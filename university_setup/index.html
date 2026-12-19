@@ -1,0 +1,2302 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Documentation for AcadStack, a system for managing academic information at a university.">
+      
+      
+      
+        <link rel="canonical" href="https://acadstack.github.io/university_setup/">
+      
+      
+        <link rel="prev" href="../user_guide/05-reference/">
+      
+      
+        <link rel="next" href="../architecture/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>Setting up your university - AcadStack</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#setting-up-acadstack-for-your-university" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="AcadStack" class="md-header__button md-logo" aria-label="AcadStack" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            AcadStack
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Setting up your university
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m14.3 16-.7-2h-3.2l-.7 2H7.8L11 7h2l3.2 9zM20 8.69V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12zm-9.15 3.96h2.3L12 9z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_2" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to system preference"  type="radio" name="__palette" id="__palette_2">
+    
+      <label class="md-header__button md-icon" title="Switch to system preference" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/acadstack/acadstack" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    acadstack/acadstack
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href=".." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Home
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../user_guide/" class="md-tabs__link">
+          
+  
+  
+  User guide
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    <li class="md-tabs__item md-tabs__item--active">
+      <a href="./" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Setting up your university
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../architecture/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Architecture
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="https://github.com/acadstack/acadstack/blob/main/README.md" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Developer guide
+
+      </a>
+    </li>
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="AcadStack" class="md-nav__button md-logo" aria-label="AcadStack" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    AcadStack
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/acadstack/acadstack" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    acadstack/acadstack
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    User guide
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    User guide
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../user_guide/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../user_guide/01-getting-started/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Getting started
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../user_guide/02-students/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Students
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../user_guide/03-faculty-and-advisors/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. Faculty and advisors
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../user_guide/04-academic-office-hod-dean/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. Academic office, HOD and Dean
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../user_guide/05-reference/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5. Reference
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Setting up your university
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Setting up your university
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#contents" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Contents
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1-first-login" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. First login
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-roles--permissions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Roles &amp; Permissions
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. Roles &amp; Permissions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#change-a-role-or-add-one" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Change a role or add one
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#the-three-roster-permissions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The three "roster" permissions
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-lists" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Lists
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. Lists">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#standard-defaults" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Standard defaults
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#working-with-a-list" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Working with a list
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#the-lists" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The lists
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#workflow-labels" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Workflow labels
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-settings" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Settings
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-academic-events" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Academic Events
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5. Academic Events">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#creating-a-session" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Creating a session
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#what-each-event-does" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What each event does
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#closing-a-session" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Closing a session
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-grading-scheme" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Grading Scheme
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="6. Grading Scheme">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#the-screen" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The screen
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#sgpa-and-cgpa" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        SGPA and CGPA
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#common-changes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Common changes
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#closed-sessions-are-protected" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Closed sessions are protected
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#degree-requirements" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Degree requirements
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-course-slot-timings" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. Course Slot Timings
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-add-users" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8. Add Users
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="8. Add Users">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#the-file" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The file
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#upload" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Upload
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#what-to-know" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What to know
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-bulk-create-courses" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9. Bulk Create Courses
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="9. Bulk Create Courses">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#the-file_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The file
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#upload_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Upload
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#what-to-know_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What to know
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#10-manage-batch-advisors" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10. Manage Batch Advisors
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#11-a-suggested-order-and-a-final-check" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        11. A suggested order, and a final check
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../architecture/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Architecture
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="https://github.com/acadstack/acadstack/blob/main/README.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Developer guide
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#contents" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Contents
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1-first-login" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. First login
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-roles--permissions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Roles &amp; Permissions
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="2. Roles &amp; Permissions">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#change-a-role-or-add-one" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Change a role or add one
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#the-three-roster-permissions" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The three "roster" permissions
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-lists" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Lists
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. Lists">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#standard-defaults" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Standard defaults
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#working-with-a-list" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Working with a list
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#the-lists" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The lists
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#workflow-labels" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Workflow labels
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-settings" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Settings
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-academic-events" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Academic Events
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="5. Academic Events">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#creating-a-session" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Creating a session
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#what-each-event-does" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What each event does
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#closing-a-session" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Closing a session
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-grading-scheme" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. Grading Scheme
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="6. Grading Scheme">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#the-screen" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The screen
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#sgpa-and-cgpa" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        SGPA and CGPA
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#common-changes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Common changes
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#closed-sessions-are-protected" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Closed sessions are protected
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#degree-requirements" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Degree requirements
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-course-slot-timings" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. Course Slot Timings
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-add-users" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8. Add Users
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="8. Add Users">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#the-file" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The file
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#upload" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Upload
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#what-to-know" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What to know
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-bulk-create-courses" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9. Bulk Create Courses
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="9. Bulk Create Courses">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#the-file_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The file
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#upload_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Upload
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#what-to-know_1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What to know
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#10-manage-batch-advisors" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10. Manage Batch Advisors
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#11-a-suggested-order-and-a-final-check" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        11. A suggested order, and a final check
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+    <a href="https://github.com/acadstack/acadstack/edit/main/docs/university_setup.md" title="Edit this page" class="md-content__button md-icon" rel="edit">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10 20H6V4h7v5h5v3.1l2-2V8l-6-6H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h4zm10.2-7c.1 0 .3.1.4.2l1.3 1.3c.2.2.2.6 0 .8l-1 1-2.1-2.1 1-1c.1-.1.2-.2.4-.2m0 3.9L14.1 23H12v-2.1l6.1-6.1z"/></svg>
+    </a>
+  
+  
+    
+      
+    
+    <a href="https://github.com/acadstack/acadstack/raw/main/docs/university_setup.md" title="View source of this page" class="md-content__button md-icon">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M17 18c.56 0 1 .44 1 1s-.44 1-1 1-1-.44-1-1 .44-1 1-1m0-3c-2.73 0-5.06 1.66-6 4 .94 2.34 3.27 4 6 4s5.06-1.66 6-4c-.94-2.34-3.27-4-6-4m0 6.5a2.5 2.5 0 0 1-2.5-2.5 2.5 2.5 0 0 1 2.5-2.5 2.5 2.5 0 0 1 2.5 2.5 2.5 2.5 0 0 1-2.5 2.5M9.27 20H6V4h7v5h5v4.07c.7.08 1.36.25 2 .49V8l-6-6H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h4.5a8.2 8.2 0 0 1-1.23-2"/></svg>
+    </a>
+  
+
+
+<h1 id="setting-up-acadstack-for-your-university">Setting up AcadStack for your university<a class="headerlink" href="#setting-up-acadstack-for-your-university" title="Permanent link">&para;</a></h1>
+<p>This guide is for the academic office staff who set AcadStack up for a university. You do everything on screen, from the <strong>University</strong> menu. You do not need to edit files, run SQL or change code.</p>
+<p>Setting up means telling AcadStack about your university:</p>
+<ul>
+<li>your departments and programs, and the other lists the screens offer;</li>
+<li>the roles your staff and students have, and what each role may do;</li>
+<li>your academic sessions and their dates;</li>
+<li>your grading scheme;</li>
+<li>your course slot timings;</li>
+<li>your courses and users;</li>
+<li>the batch advisors.</li>
+</ul>
+<p>The sections below follow the menu, top to bottom. Read <strong>First login</strong> and <strong>Roles &amp; Permissions</strong> first, because a new administrator account cannot yet open every screen.</p>
+<h2 id="contents">Contents<a class="headerlink" href="#contents" title="Permanent link">&para;</a></h2>
+<ol>
+<li><a href="#1-first-login">First login</a></li>
+<li><a href="#2-roles--permissions">Roles &amp; Permissions</a></li>
+<li><a href="#3-lists">Lists</a></li>
+<li><a href="#4-settings">Settings</a></li>
+<li><a href="#5-academic-events">Academic Events</a></li>
+<li><a href="#6-grading-scheme">Grading Scheme</a></li>
+<li><a href="#7-course-slot-timings">Course Slot Timings</a></li>
+<li><a href="#8-add-users">Add Users</a></li>
+<li><a href="#9-bulk-create-courses">Bulk Create Courses</a></li>
+<li><a href="#10-manage-batch-advisors">Manage Batch Advisors</a></li>
+<li><a href="#11-a-suggested-order-and-a-final-check">A suggested order, and a final check</a></li>
+</ol>
+<p>Screens save the row you edit when you press its save button, and show a short message in the middle of the screen. A message that does not start with "Saved" tells you what to fix.</p>
+<h2 id="1-first-login">1. First login<a class="headerlink" href="#1-first-login" title="Permanent link">&para;</a></h2>
+<p>A new installation has one user: <code>admin</code>, with the role <strong>Superuser</strong>. The person who installed AcadStack gets its password from the server's startup output, where it is printed once.</p>
+<ol>
+<li>Open the application's address and log in as <code>admin</code>.</li>
+<li>Click the key icon at the top right and change the password.</li>
+<li>Open <strong>Users → Find User</strong>, open <code>admin</code>, and replace the email address <code>admin@localhost</code> with a real one. Save. Password reset emails go to this address.</li>
+<li>Do <strong>Roles &amp; Permissions</strong> (section 2) before anything else.</li>
+</ol>
+<p>Other people log in with the login id you give them. A user created from a file has a random password nobody knows, and AcadStack sends no email. Each person sets their own password in one of two ways:</p>
+<ul>
+<li>On the login page they click <strong>Password Reset</strong>, enter their login id and the email address you registered for them, and follow the emailed key. This needs the server's email settings to be working.</li>
+<li>Or you open the user (<strong>Users → Find User</strong>), press <strong>Generate Password Reset Key</strong>, and give the key to the person. It is valid for 30 minutes. They click <strong>Password Reset</strong> on the login page, enter their login id and email, press <strong>Request Reset</strong>, then enter a new password and the key.</li>
+</ul>
+<h2 id="2-roles--permissions">2. Roles &amp; Permissions<a class="headerlink" href="#2-roles--permissions" title="Permanent link">&para;</a></h2>
+<p><em>University → Roles &amp; Permissions</em></p>
+<p>A <strong>role</strong> is a kind of user, such as Student, Faculty or Academic Section. A <strong>permission</strong> is one thing a role may do. Everything a user can see or do comes from the permissions of their role. Each user has one role.</p>
+<p>A new installation comes with nine roles: Student, Academic Section, Faculty, Head of Dept., Dean of Academics, Superuser, Guest, Placement Cell and Research Section. There is no separate advisor role: a batch advisor is a faculty member you assign to students (see <a href="#10-manage-batch-advisors">Manage Batch Advisors</a>). You can change their permissions, rename them, and add your own.</p>
+<p>The Superuser role holds every permission the setup screens need. If your office staff will do the setup, you can instead give them users with the <strong>Academic Section</strong> role, which holds them too.</p>
+<h3 id="change-a-role-or-add-one">Change a role or add one<a class="headerlink" href="#change-a-role-or-add-one" title="Permanent link">&para;</a></h3>
+<ul>
+<li>To change a role, click it, tick or untick permissions, and press <strong>Save</strong>. The role's code cannot change; its label can.</li>
+<li>To add a role, press <strong>New role</strong>, enter a code of up to 4 characters and a label, tick its permissions, and press <strong>Save</strong>. Always tick <code>app.access</code>, which lets the role use the application at all.</li>
+<li>A permission such as <code>courses.edit</code> comes in several versions, for example <code>:own</code> (only the user's own records) and <code>:any</code> (every record). Tick the version you mean.</li>
+</ul>
+<h3 id="the-three-roster-permissions">The three "roster" permissions<a class="headerlink" href="#the-three-roster-permissions" title="Permanent link">&para;</a></h3>
+<p>Some screens need to find <em>a kind of person</em>, for example "the instructors" or "the students". AcadStack does not guess this from a role's name. It asks which roles hold one of these permissions:</p>
+<table>
+<thead>
+<tr>
+<th>Permission</th>
+<th>Tick it for roles whose users count as…</th>
+<th>What it controls</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>roster.student</code></td>
+<td>students</td>
+<td>The student lookup by entry number, bulk enrolment, grade sheets and student lists find these users.</td>
+</tr>
+<tr>
+<td><code>roster.instructor</code></td>
+<td>instructors</td>
+<td>These users are offered wherever you choose an instructor: course offerings, batch advisors and the supervisor of a doctoral committee.</td>
+</tr>
+<tr>
+<td><code>roster.acad_section</code></td>
+<td>the academic section</td>
+<td>These users receive the emails about grade submission.</td>
+</tr>
+</tbody>
+</table>
+<p>Examples:</p>
+<ul>
+<li>You add a role "Visiting Faculty" and want visiting faculty to be chosen as instructors. Tick <code>roster.instructor</code> on it.</li>
+<li>Heads of departments who also teach need <code>roster.instructor</code> on the Head of Dept. role. A new installation does not give it to them.</li>
+</ul>
+<p>The student lookup and bulk enrolment find only students marked <strong>Registered</strong>; see <a href="#8-add-users">Add Users</a>.</p>
+<h2 id="3-lists">3. Lists<a class="headerlink" href="#3-lists" title="Permanent link">&para;</a></h2>
+<p><em>University → Lists</em></p>
+<p>The drop-down lists on the screens differ between universities, so you define them here. A new installation has almost none. Fill them in before you add users or courses, because those use them.</p>
+<h3 id="standard-defaults">Standard defaults<a class="headerlink" href="#standard-defaults" title="Permanent link">&para;</a></h3>
+<p>To skip most of the typing, press <strong>Add standard defaults</strong> at the top of the <em>University lists</em> tab and confirm. It adds items common to IIT/NIT-type institutes:</p>
+<ul>
+<li><strong>Departments</strong>: Academic Section and eleven common departments, such as CSE, EE, ME and HSS.</li>
+<li><strong>Degrees</strong>: B.Tech, B.S., B.Tech-M.Tech Dual Degree, M.Tech, M.Sc, M.S. (Research), MBA, MCA and PhD, each with its <code>level</code> and <code>printed_name</code>.</li>
+<li><strong>CourseTypes</strong>: Basic science, engineering science, HSS and programme cores; programme, open and HSS electives; project, internship, seminar and non-credit.</li>
+<li><strong>PersonCategories</strong>: GEN, EWS, OBC, SC, ST, PWD.</li>
+<li><strong>DegreeType</strong>: Regular, Honours, Degree with Minor.</li>
+<li><strong>CourseFreqs</strong>: Odd, Even, Summer and Any semester.</li>
+<li><strong>CourseSlots</strong>: lecture slots A to H and lab slots L1 to L5, with timings (see <a href="#7-course-slot-timings">Course Slot Timings</a>).</li>
+<li><strong>CalendarEvents</strong>: Orientation programme, Semester registration and fee payment, Mid-semester break.</li>
+<li>Two <strong>feedback forms</strong>, mid-semester and end-semester, each with eight questions rated on a 5-point agreement scale (Strongly agree 5 to Strongly disagree 1) and a comments box. Change the scale, its points or the questions in <em>Courses → Create Feedback</em>. A form is added only if no form of that type is active.</li>
+</ul>
+<p>It adds only what is missing. An item whose code is already in a list is left as it is, even if hidden, so pressing the button again does nothing. After adding the defaults, change the labels and order, and hide what your university does not use. Nothing is added unless you press the button.</p>
+<p>The screen has two tabs: <strong>University lists</strong> (this section) and <strong>Workflow labels</strong> (described at the end).</p>
+<h3 id="working-with-a-list">Working with a list<a class="headerlink" href="#working-with-a-list" title="Permanent link">&para;</a></h3>
+<ol>
+<li>Choose a list in the <strong>List</strong> box.</li>
+<li>To add an item, press <strong>Add item</strong>, fill in the new row and press its save button.</li>
+<li>To change an item, edit its label, order or attributes and press its save button.</li>
+<li>To stop offering an item, tick <strong>Hidden</strong> and save. Hidden items disappear from the drop-downs. Items cannot be deleted.</li>
+</ol>
+<p>Each item has:</p>
+<ul>
+<li>a <strong>code</strong>, which is what AcadStack stores. It cannot be changed after saving, and it must be unique within the list. The longest code allowed differs by list (see the table below);</li>
+<li>a <strong>label</strong>, which people see (up to 200 characters);</li>
+<li>an <strong>order</strong>, which sorts the item within the list (new items go last);</li>
+<li>for some lists, <strong>attributes</strong> (see below).</li>
+</ul>
+<h3 id="the-lists">The lists<a class="headerlink" href="#the-lists" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>List</th>
+<th>What it is</th>
+<th>Longest code</th>
+<th>Attributes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Departments</td>
+<td>Departments and sections. <code>ALL</code> ("All Departments") is built in and cannot be hidden.</td>
+<td>4</td>
+<td>none</td>
+</tr>
+<tr>
+<td>Degrees</td>
+<td>Your programs, such as B.Sc., M.Sc., PhD.</td>
+<td>20</td>
+<td><code>level</code>, <code>printed_name</code>, <code>specialisation</code></td>
+</tr>
+<tr>
+<td>CourseSlots</td>
+<td>The names of your timetable slots, such as A, B, C.</td>
+<td>10</td>
+<td>none</td>
+</tr>
+<tr>
+<td>CourseTypes</td>
+<td>Kinds of course, such as core, elective, project.</td>
+<td>4</td>
+<td><code>group</code></td>
+</tr>
+<tr>
+<td>MinorConcSpecialization</td>
+<td>Minors, concentrations and specialisations a student can take.</td>
+<td>10</td>
+<td>none</td>
+</tr>
+<tr>
+<td>PersonCategories</td>
+<td>The category recorded for a person, such as General or SC.</td>
+<td>10</td>
+<td>none</td>
+</tr>
+<tr>
+<td>DegreeType</td>
+<td>The type of a student's degree, such as Regular or Honors.</td>
+<td>10</td>
+<td>none</td>
+</tr>
+<tr>
+<td>CourseFreqs</td>
+<td>How often a course runs, such as Odd semester or Any semester.</td>
+<td>1</td>
+<td>none</td>
+</tr>
+<tr>
+<td>CalendarEvents</td>
+<td>Extra dated events you want on <em>Academic Events</em>, such as Orientation week.</td>
+<td>20</td>
+<td>none</td>
+</tr>
+</tbody>
+</table>
+<p>Some details:</p>
+<ul>
+<li><strong>Degrees.</strong></li>
+<li><code>level</code> is <code>UG</code>, <code>PG</code> or <code>PHD</code>. It decides which grading scheme applies to the program's students, and a student sees the PhD menu only if the program's level is <code>PHD</code>. Give every program a level.</li>
+<li><code>printed_name</code> is the program's name as printed on grade sheets and degree certificates, for example "Bachelor of Science". If you leave it blank, the label is printed.</li>
+<li><code>specialisation</code> is an extra line printed under the degree name on the certificate. Leave it blank if you have none.</li>
+<li><strong>CourseTypes.</strong> <code>group</code> is <code>CORE</code> or <code>ELECTIVE</code>. Reports that count core and elective credits use it. A type with no group is counted as neither.</li>
+<li><strong>CourseFreqs.</strong> A course created from a file gets the frequency <code>A</code>. Add an item with the code <code>A</code> (for example "Any semester") so that these courses show a label.</li>
+<li><strong>CalendarEvents.</strong> An event's code must not clash with a built-in event or with another event. For example, <code>CLASSES</code> is refused. Events you add here show on <em>Academic Events</em> as extra rows with optional start and end dates.</li>
+</ul>
+<p>Messages you may meet:</p>
+<ul>
+<li>"A Departments code must be 1 to 4 characters." The code is too long for that list.</li>
+<li>"Departments already has the code MTH." Codes are unique within a list.</li>
+<li>"The list and code of a saved item can't change." Hide the item and add a new one.</li>
+</ul>
+<h3 id="workflow-labels">Workflow labels<a class="headerlink" href="#workflow-labels" title="Permanent link">&para;</a></h3>
+<p>The second tab, <strong>Workflow labels</strong>, is for the words the application itself uses: course statuses, enrolment statuses, attendance codes, class types (lecture, tutorial, lab), calendar event names and so on. AcadStack's logic depends on these codes, so you cannot add or remove one. You can change the label people see.</p>
+<ol>
+<li>Click <strong>Workflow labels</strong>.</li>
+<li>Edit the text next to a code, for example change "Credit for Minor" to "Credit towards Minor".</li>
+<li>Press <strong>Save</strong> at the top. A label you changed gets a <strong>Use default</strong> button that puts the original back.</li>
+</ol>
+<p>Under <strong>EnrolTypes</strong> you can also tick <strong>Hidden</strong> for an enrolment type your university does not use. Hidden types are not offered when students enrol. Credit (<code>C</code>) cannot be hidden.</p>
+<h2 id="4-settings">4. Settings<a class="headerlink" href="#4-settings" title="Permanent link">&para;</a></h2>
+<p><em>University → Settings</em></p>
+<p>Each setting is one row with its own save button. Press the button on the row you changed. A value that is not acceptable is refused with a message such as "Invalid value for help_email".</p>
+<table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>What it does</th>
+<th>Default</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>max_credits</code></td>
+<td>The most credits a student may enrol for in one session (1 to 100).</td>
+<td>24</td>
+</tr>
+<tr>
+<td><code>credit_structure</code></td>
+<td>The parts in which a course's credits are written, as labels joined by <code>-</code>, with no spaces. The course form shows one box per part, and the last part is always the credits. For example <code>L-T-P-C</code> for lecture, tutorial, practical and credits.</td>
+<td>L-T-P-S-C</td>
+</tr>
+<tr>
+<td><code>face_match_tolerance</code></td>
+<td>How strictly photo attendance matches faces (above 0, up to 1). Lower is stricter.</td>
+<td>0.45</td>
+</tr>
+<tr>
+<td><code>lockout_limit</code></td>
+<td>How many wrong password-reset keys, and how many keys issued, are allowed for a login before it is locked out (1 to 100).</td>
+<td>5</td>
+</tr>
+<tr>
+<td><code>page_size</code></td>
+<td>Rows per page in search results (1 to 500).</td>
+<td>25</td>
+</tr>
+<tr>
+<td><code>fees_check_enabled</code></td>
+<td>When on, students must submit their fee payment details before they can enrol.</td>
+<td>on</td>
+</tr>
+<tr>
+<td><code>results_need_feedback</code></td>
+<td>When on, a student sees a session's results (grades, SGPA, CGPA, grade sheet) only after submitting the end-semester feedback for every instructor of their credit courses that session. Applies only to sessions with <strong>Course feedback</strong> dates. A student who missed the feedback window keeps seeing NA until the window is reopened or this setting is turned off; <em>Students with Pending Feedback</em> lists who is affected.</td>
+<td>off</td>
+</tr>
+<tr>
+<td><code>institute_name</code></td>
+<td>Your institute's name. Printed on degree certificates.</td>
+<td>blank</td>
+</tr>
+<tr>
+<td><code>terms_per_year</code></td>
+<td>Regular sessions (semesters) in a year of study (1 to 12). Grade cards print the year of study from it.</td>
+<td>2</td>
+</tr>
+<tr>
+<td><code>institute_place</code></td>
+<td>Your institute's place. Printed on certificates ("Given at …").</td>
+<td>blank</td>
+</tr>
+<tr>
+<td><code>app_url</code></td>
+<td>The web address of this application, starting with <code>http://</code> or <code>https://</code>. Given to users in emails.</td>
+<td>blank</td>
+</tr>
+<tr>
+<td><code>terms_url</code></td>
+<td>The web address of your terms-of-use page, starting with <code>http://</code> or <code>https://</code>. Shown as a link on the login pages. A blank value hides the link.</td>
+<td>blank</td>
+</tr>
+<tr>
+<td><code>guide_url</code></td>
+<td>The web address of your user guide, starting with <code>http://</code> or <code>https://</code>. Shown as a link on the login pages, the Home page and the Help page. A blank value hides the link.</td>
+<td>blank</td>
+</tr>
+<tr>
+<td><code>grades_instructions_url</code></td>
+<td>The web address of a page with your extra instructions for grade submission this session, starting with <code>http://</code> or <code>https://</code>. Shown inside the <em>Upload Grades</em> screen, under "Additional Instructions Specific to This Session". The page must allow being shown inside another site. A blank value shows nothing.</td>
+<td>blank</td>
+</tr>
+<tr>
+<td><code>help_email</code></td>
+<td>The address for help requests. It is also shown to users on the Help page and the login page, and receives access-violation alerts.</td>
+<td>blank</td>
+</tr>
+<tr>
+<td><code>broadcast_emails</code></td>
+<td>Addresses that receive the academic calendar alerts. Enter one address per line.</td>
+<td>none</td>
+</tr>
+</tbody>
+</table>
+<p>Something printed or sent with a blank value leaves that part out. Set the institute name and place before you print any certificate.</p>
+<p>Set <code>credit_structure</code> before you add courses. Every course must have one number per part: a course saved under another structure must be given a number for each new part the next time it is saved, and a course file is refused if its <code>ltp</code> has the wrong number of parts (see <a href="#9-bulk-create-courses">Bulk Create Courses</a>).</p>
+<p>A newly saved <code>help_email</code>, <code>terms_url</code> or <code>guide_url</code> appears on the Help and login pages the next time a user logs in.</p>
+<h2 id="5-academic-events">5. Academic Events<a class="headerlink" href="#5-academic-events" title="Permanent link">&para;</a></h2>
+<p><em>University → Academic Events</em></p>
+<p>An <strong>academic session</strong> is a term, such as "Fall2026", with its calendar. The screen opens on the list of <strong>Academic Sessions</strong>, newest first, with each session's type, start and end dates and status (Upcoming, Current, Past or Closed). From the list you can open a session, create a new one with <strong>New session</strong>, or close one. You can filter the list by name, and hide closed sessions.</p>
+<h3 id="creating-a-session">Creating a session<a class="headerlink" href="#creating-a-session" title="Permanent link">&para;</a></h3>
+<ol>
+<li>Press <strong>New session</strong> on the list, then type the <strong>Session name</strong>: any text of up to 30 characters in your university's own style, for example <code>Fall2026</code>, <code>2026-I</code> or <code>Monsoon 2026-27</code>. The application orders sessions by their dates, never by their names.</li>
+<li>Choose its <strong>Type</strong>:</li>
+<li><strong>Regular</strong>: a semester. Regular sessions are a student's semesters I, II, III, ...</li>
+<li><strong>Additional term</strong>: a term that runs alongside the regular ones, such as a summer term or a trimester. A course taken there is a full repeat.</li>
+<li><strong>Supplementary exam</strong>: a supplementary (re-)exam session for students who failed a course.</li>
+</ol>
+<p>Additional terms and supplementary exams are not semesters and have no grade card; their results appear on the card of the semester before them. They are never picked as the current session.
+3. Enter the dates of each event in the list (below). The events are grouped by phase: Session, Registration, Teaching and exams, Feedback, Grades and results, and your own University events. Every built-in event, marked <strong>*</strong>, needs its dates unless you tick <strong>Not held</strong> on it. Tick it for an event this session doesn't have, such as mid-semester feedback. Its dates are then cleared, and the screen says what follows (for example "Students cannot withdraw from courses"; see the table below). Your own University events are always optional.
+4. Press <strong>Create session</strong> and confirm. The session then opens on its own page, and appears in the list. <strong>Cancel</strong> returns to the list without creating anything.</p>
+<p>To save typing, choose a session in <strong>Fill the dates from another session</strong> and press <strong>Fill dates</strong>, once you have entered this session's start date. Every date of that session, and its Not held ticks, are copied and moved by the gap between the two start dates. A session end date you have already entered is kept. Check the dates, then save; nothing is saved until you do.</p>
+<p>The date pickers open within the session's dates.</p>
+<p>Rules the screen enforces:</p>
+<ul>
+<li>A new session needs its <strong>Academic session</strong> start and end dates, because the application orders sessions and chooses the current one by them.</li>
+<li>A date outside the session's start and end dates is allowed, but its row warns "Outside the session", and saving lists those dates and asks you to confirm. A <strong>Result declaration</strong> after the session ends is not flagged. To enter such a date, type it, because the picker greys out days outside the session.</li>
+<li>An event marked <strong>Not held</strong> cannot have dates.</li>
+<li>Each event's start may not be after its end, and the events must come in this order (each date on or after the one before it):</li>
+<li><strong>Course pre-registration</strong> start, then <strong>Course add/drop</strong> start, then <strong>Course withdrawal</strong> start;</li>
+<li><strong>Classes</strong> start, then <strong>Mid sem exams</strong> start; <strong>Mid sem exams</strong> end, then <strong>End sem exams</strong> start;</li>
+<li><strong>Midsem course feedback</strong> start, then <strong>Show feedback (midsem)</strong>; <strong>Course feedback</strong> start, then <strong>Show feedback (endsem)</strong>;</li>
+<li><strong>Grades submission</strong> end, then <strong>Result declaration</strong>. So instructors cannot upload grades after the results are declared.</li>
+</ul>
+<p>A date that breaks a rule is reported on its row as you type, for example "Grades submission ends must not be after result declaration", and the screen does not save until you fix it. The server checks the same rules against the dates the session will have after the save, including those you didn't change.
+- The session name is permanent, at most 30 characters, and cannot contain <code>/ \ ? # %</code> or be just <code>-</code>, because it goes into web addresses and file names.</p>
+<p>To change a session later, click its name in the list, edit the dates and press <strong>Save changes</strong>. <strong>Back</strong> returns to the list, and asks first if you have unsaved changes. The list shows every session, including older ones. The pickers elsewhere in the application offer only the current session and the next two; to choose an older one there, tick <strong>Other</strong> and type its name. A user who may only view the calendar can open a session to look at its dates, and sees no <strong>New session</strong> button.</p>
+<h3 id="what-each-event-does">What each event does<a class="headerlink" href="#what-each-event-does" title="Permanent link">&para;</a></h3>
+<p>The event names can be relabelled on the <strong>Workflow labels</strong> tab of <em>Lists</em>. Their meaning stays the same.</p>
+<p>An event with no dates, or marked <strong>Not held</strong>, does not happen: what the table says it opens stays closed. The exception is <strong>Result declaration</strong>: without it, students see their grades as soon as they are entered.</p>
+<table>
+<thead>
+<tr>
+<th>Event</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Academic session</td>
+<td>Start and end of the term.</td>
+</tr>
+<tr>
+<td>Course pre-registration</td>
+<td>Students can add and drop courses between these dates.</td>
+</tr>
+<tr>
+<td>Classes</td>
+<td>On the start date, offerings that are still "Enrolling" become "Running".</td>
+</tr>
+<tr>
+<td>Course add/drop</td>
+<td>A second window in which students can add or drop courses.</td>
+</tr>
+<tr>
+<td>Midsem course feedback</td>
+<td>Students can submit mid-semester feedback between these dates.</td>
+</tr>
+<tr>
+<td>Mid sem exams</td>
+<td>Shown on the calendar. Nothing acts on these dates.</td>
+</tr>
+<tr>
+<td>Course withdrawal</td>
+<td>Students can withdraw from a course between these dates.</td>
+</tr>
+<tr>
+<td>End sem exams</td>
+<td>Shown on the calendar. Nothing acts on these dates.</td>
+</tr>
+<tr>
+<td>Course feedback</td>
+<td>Students can submit end-of-term feedback between these dates.</td>
+</tr>
+<tr>
+<td>Grades submission</td>
+<td>Instructors can submit grades between these dates. After the end date, running offerings become "Completed".</td>
+</tr>
+<tr>
+<td>Show feedback (midsem), Show feedback (endsem)</td>
+<td>The date from which the feedback results can be seen.</td>
+</tr>
+<tr>
+<td>Result declaration</td>
+<td>A single date. Students see their grades, and can download their grade sheets, only from this date. The academic section sees the grades before it. <em>Generate Students Credits Data</em> runs only from this date, and only for a regular session: it saves each student's core figures of that semester. After the results of an additional term or supplementary exam, generate the data of the semester before it again.</td>
+</tr>
+<tr>
+<td>Session closed</td>
+<td>Set only by closing the session (below).</td>
+</tr>
+</tbody>
+</table>
+<p>Any events you added under <em>Lists → CalendarEvents</em> appear below these as optional rows, with the same date-range rule.</p>
+<h3 id="closing-a-session">Closing a session<a class="headerlink" href="#closing-a-session" title="Permanent link">&para;</a></h3>
+<p>When a session is over and all its grades are in, press <strong>Close</strong> on its row in the list (the <strong>Actions</strong> column shows only for users with the <code>sessions.close</code> permission), or <strong>Close session</strong> in the <em>Close this session</em> box at the bottom of its page. A closed session opens read-only. This freezes the credits of its enrolments, so that later changes to courses do not change transcripts. After that, a grade change needs a reason, and the grading scheme cannot be changed in a way that alters the session's results (see <a href="#6-grading-scheme">Grading Scheme</a>). <strong>It cannot be undone.</strong></p>
+<p>A session cannot be closed while an offering is still enrolling or running, or while grades are pending. The message names the courses. You need the <code>sessions.close</code> permission.</p>
+<h2 id="6-grading-scheme">6. Grading Scheme<a class="headerlink" href="#6-grading-scheme" title="Permanent link">&para;</a></h2>
+<p><em>University → Grading Scheme</em></p>
+<p>A grading scheme says which grades exist and how each one counts. A new installation has one 10-point scheme for each program level (UG, PG, PHD): A is 10 points, A- 9, B 8, B- 7, C 6, C- 5, D 4, E 2, F 0, plus NP, NF, I, W, S and U, which carry no points. Change these to match your university.</p>
+<p>NA ("not graded yet") is built in. Do not add it.</p>
+<h3 id="the-screen">The screen<a class="headerlink" href="#the-screen" title="Permanent link">&para;</a></h3>
+<p>Choose a scheme in the <strong>Scheme</strong> box. For the chosen scheme you can set:</p>
+<ul>
+<li><strong>Name</strong>, for your own reference.</li>
+<li><strong>Program level</strong>: <code>UG</code>, <code>PG</code> or <code>PHD</code>. A program uses the schemes of its level (the <code>level</code> you set on the program in <em>Lists → Degrees</em>).</li>
+<li><strong>From session</strong> and <strong>Until session</strong>: the sessions the scheme applies to. Leave <strong>From</strong> blank for "from the start" and <strong>Until</strong> blank for "no end". The names must be sessions that exist (see <a href="#5-academic-events">Academic Events</a>); only the current and next two are suggested, so type the name of an earlier session.</li>
+<li>The <strong>grade table</strong>. For each grade:</li>
+<li><strong>Grade</strong>: 1 or 2 characters, in capitals.</li>
+<li><strong>Points</strong>: its grade points. A <strong>Pass</strong> or <strong>Fail</strong> grade has points (a fail usually 0); the other categories have none.</li>
+<li>
+<p><strong>Category</strong>: what the grade does.</p>
+<ul>
+<li><strong>Pass</strong>: counts in the SGPA and CGPA and earns the course's credits.</li>
+<li><strong>Fail</strong>: counts in the SGPA with its points and earns no credit.</li>
+<li><strong>Credit, no GPA</strong>: earns the course's credits but stays out of the SGPA and CGPA.</li>
+<li><strong>Left out</strong>: earns nothing and stays out of the SGPA and CGPA.</li>
+</ul>
+<p>The default scheme makes A to C- <strong>Pass</strong>; D <strong>Pass</strong>, except <strong>Fail</strong> for PHD; E and F <strong>Fail</strong>; S and NP <strong>Credit, no GPA</strong>, except <strong>Left out</strong> for S at PHD and NP at PG and PHD; and NF, U, I and W <strong>Left out</strong>.
+  - <strong>Audit allowed</strong>: the grade can be given to a student auditing the course.
+- How the SGPA and CGPA are computed (see <a href="#sgpa-and-cgpa">SGPA and CGPA</a> below).</p>
+</li>
+</ul>
+<p>Buttons: <strong>Add grade</strong>, <strong>Copy scheme</strong>, <strong>Delete scheme</strong> and, at the top, <strong>Save</strong>. Nothing is stored until you press <strong>Save</strong>.</p>
+<h3 id="sgpa-and-cgpa">SGPA and CGPA<a class="headerlink" href="#sgpa-and-cgpa" title="Permanent link">&para;</a></h3>
+<p>Student Academics, grade cards, transcripts and <em>Generate Students Credits Data</em> all take their figures from one computation, so they agree. Only a confirmed credit enrolment counts, and each attempt is scored with the grades of its own session's scheme. Regular sessions are a student's semesters. An additional term or supplementary exam belongs to the semester before it. The scheme of a semester's session decides that semester's SGPA, CGPA and rounding.</p>
+<p>A semester's <strong>SGPA</strong> is the sum of points × credits over its Pass and Fail attempts, divided by their credits; those credits are its <strong>registered credits</strong>. Its <strong>CGPA</strong> does the same over every attempt up to that semester, with repeats resolved as the scheme says. A semester with no such credits shows <strong>N/A</strong>. <strong>Earned credits</strong> are those of Pass and Credit, no GPA attempts; the cumulative figure counts each course once. <strong>Backlogs</strong> are the courses whose last result is a Fail.</p>
+<p>Each scheme has these settings. A new installation uses the values in brackets.</p>
+<ul>
+<li><strong>Repeated course in the CGPA</strong> (latest attempt): the latest attempt replaces the earlier ones, the best one is kept (the later one on a tie), or every attempt counts.</li>
+<li><strong>Uncleared fails count in the CGPA</strong> (on): when off, the CGPA leaves out a course whose kept attempt is a Fail.</li>
+<li><strong>SGPA lock</strong> (on): when on, a semester's SGPA never changes. Results from an additional term or supplementary exam count in the CGPA only. When off, they count in the SGPA of the semester they belong to, and a later pass of a course failed in a semester takes the F's place in that semester's SGPA, earned credits and CGPA.</li>
+<li><strong>Pass by repeat in a later semester</strong> (replaces the F in the original semester): applies with the SGPA lock off. It says whether a pass by full repeat in a later regular semester takes the F's place in the original semester, or counts in its own semester's SGPA beside the F.</li>
+<li><strong>Supplementary grade cap</strong> (none): the most points a pass in a supplementary exam session earns. A supplementary attempt without credits takes the credits of the course's earlier attempt.</li>
+<li><strong>GPA decimals</strong> and <strong>Rounding</strong> (2, half up): rounding is done once, at the end; <strong>Truncate</strong> drops the further digits.</li>
+<li><strong>Grade cards and transcripts print every attempt</strong> (on): every attempt of a repeated course is printed, with a failed attempt marked <em>(replaced)</em> when a later pass took its place, and an attempt that counts in no SGPA marked <em>(not in SGPA)</em>. When off, each course is printed once, in the semester of its first attempt, with the attempt the CGPA keeps.</li>
+</ul>
+<p>On Student Academics a regular session shows its semester's figures. An additional term or supplementary exam shows none, and a note under a grade says where it counts if not in that session's SGPA.</p>
+<p><em>Generate Students Credits Data</em> stores a copy of each student's figures, which the <em>CGPA and SGPA report</em> reads. A change that alters the figures deletes the copies it may have made out of date:</p>
+<ul>
+<li>A change to a student's grade, enrolment type or status, or a new enrolment, deletes that student's copies from the semester of their first attempt at the course onward. A later pass can change an earlier semester (with the SGPA lock off), and an additional term or supplementary exam counts in the semester before it.</li>
+<li>A change to a course's credits does the same for each graded enrolment in a session not closed yet.</li>
+<li>Cancelling an offering, or moving it to another session or course, or changing a session's result declaration date, deletes every copy of its students.</li>
+<li>Changing a student's program to one of another level deletes their copies.</li>
+<li>Saving the grading schemes with a change, changing a session's kind or start date, or changing a program's level, deletes every copy.</li>
+</ul>
+<p>The copies count declared results only. A copy that leaves out results not declared yet, and would change once they are, goes out of date on their declaration date.</p>
+<p>The report then says how many students with graded courses counting in the session have no stored figures, and how many have figures out of date; generate the data of the session again.</p>
+<h3 id="common-changes">Common changes<a class="headerlink" href="#common-changes" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>Change the grades for good from a session onward.</strong> Press <strong>Copy scheme</strong>, name the copy, set <strong>From session</strong> to the first session it applies to, and change the grades. Then open the old scheme and set its <strong>Until session</strong> to the session before.</li>
+<li><strong>A one-off change in a single session.</strong> Copy the scheme, and set both <strong>From</strong> and <strong>Until</strong> to that session.</li>
+</ul>
+<p>If more than one scheme of a level covers a session, the one with the <strong>narrowest</strong> range applies. For that reason, two schemes of the same level must either not overlap, or one's range must lie wholly inside the other's. Otherwise the save is refused, for example: "Schemes UG Fall2026 only and UG Fall2026 only (copy) overlap; for the same level, one range must lie inside the other."</p>
+<p>Every level needs at least one scheme. The screen refuses a save that leaves one without.</p>
+<h3 id="closed-sessions-are-protected">Closed sessions are protected<a class="headerlink" href="#closed-sessions-are-protected" title="Permanent link">&para;</a></h3>
+<p>A save is refused if it would change the grading rules that apply to a session that has been closed: its grades or any of the settings above. Renaming the scheme is fine. For example: "Session Fall2026 is closed, and this change alters the grading rules of its UG students." Adding rules for a period that is still open is fine.</p>
+<h3 id="degree-requirements">Degree requirements<a class="headerlink" href="#degree-requirements" title="Permanent link">&para;</a></h3>
+<p><em>University → Degree Requirements</em></p>
+<p>A requirement set states the credits a degree requires: a minimum in total, a minimum of audit credits, and a minimum for each course type you list (the codes of <em>Lists → CourseTypes</em>, such as program core, program elective or open elective). The regular transcript ends with a row that says whether the student meets their set, and shows their earned and required credits for each line. Minor and concentration transcripts have no such row. A new installation has no sets.</p>
+<p>For each set you choose:</p>
+<ul>
+<li><strong>Name</strong>, for your own reference.</li>
+<li><strong>Program</strong> and <strong>Department</strong>. <code>ALL</code> makes the set apply to every department of the program. A set for the student's own department beats one for <code>ALL</code>, and the two may cover the same batches. For example, with one set for <code>ALL</code> and one for <code>CSE</code>, CSE students are held to the CSE set and the students of every other department to the <code>ALL</code> set. The two sets are not combined: the department's set applies alone, with its own minimums and course types. For a batch the department's set does not cover, its students are held to the <code>ALL</code> set if that covers it.</li>
+<li><strong>From batch</strong> and <strong>Until batch</strong>: the entry years (<code>year_of_entry</code>) the set applies to. Leave either blank for no limit. A student is held to the set of their batch, so when the rules change, add a new set from the first batch they apply to and end the old one at the batch before. Two sets of the same program and department may not share a batch; such a save is refused.</li>
+<li><strong>Minimum total credits</strong>, <strong>Minimum audit credits</strong>, and a minimum for each course type, with at most 2 decimals. Course types are optional. A set without any checks only the total and audit credits, and the transcript row shows only those two. A set without course types whose two minimums are 0 is met by every student it applies to.</li>
+</ul>
+<p>Hiding a program, department or course type in <em>Lists</em> leaves the sets that already use it as they are, and they can still be saved. A new set cannot choose a hidden item.</p>
+<p>How credits are counted:</p>
+<ul>
+<li>A credit course counts once, however often it was taken, when its grade earns credit under the grading scheme. The course counts under the course type its offering is categorised as for the student (the offering's <em>Crediting Categorization</em>). If the attempt that counts was in an offering not categorised for the student, such as a repeat in a summer term, the course keeps the type of the student's latest other attempt that has one. A course without a type counts only in the total, and so does a course of a type the set does not list. Credits beyond a type's minimum do not make up for another type.</li>
+<li>An audited course counts toward the audit credits when its grade earns credit (category <strong>Pass</strong> or <strong>Credit, no GPA</strong> in the grading scheme). In the default scheme, NP earns credit for UG programs only. An audited course whose credits are not known counts 0.</li>
+<li>A student's own copy counts only the results it shows.</li>
+<li>When the student's program has sets but none applies to their department and batch, the row says that degree requirements are not defined for their program, department and batch. A program with no set gets no row.</li>
+</ul>
+<p>Buttons: <strong>New set</strong>, <strong>Copy set</strong>, <strong>Delete set</strong>, <strong>Add course type</strong> and, at the top, <strong>Save</strong>. Nothing is stored until you press <strong>Save</strong>.</p>
+<h2 id="7-course-slot-timings">7. Course Slot Timings<a class="headerlink" href="#7-course-slot-timings" title="Permanent link">&para;</a></h2>
+<p><em>University → Course Slot Timings</em></p>
+<p>A <strong>slot</strong> is a named block of the weekly timetable. When you offer a course you choose a slot, and AcadStack uses the slot's times to warn a student whose courses clash. <strong>A course offered in a slot that has no timings cannot be enrolled in</strong>, so enter the timings of every slot you use.</p>
+<p>The slot names come from <em>Lists → CourseSlots</em>; add them there first.</p>
+<p>If you added the <a href="#standard-defaults">standard defaults</a>, slots A to H already have three 50-minute hours each, between 8:00 and 12:50 on Monday to Friday, with no two slots at the same time. Lab slots L1 to L5 run 14:00 to 16:50, one on each weekday. Change them to match your timetable.</p>
+<ol>
+<li>Press <strong>Add</strong>. A new row appears.</li>
+<li>Choose the <strong>Slot</strong> and the <strong>Week day</strong>.</li>
+<li>Enter the <strong>Start time</strong> and <strong>End time</strong> as four-digit 24-hour numbers without a colon: <code>900</code> for 9:00 and <code>1450</code> for 2:50 pm.</li>
+<li>Press the green save button on the row and confirm.</li>
+</ol>
+<p>A slot with classes on several days has one row per day. Use the red button to delete a row.</p>
+<p>Messages you may meet:</p>
+<ul>
+<li>"Start time should be before the end time!"</li>
+<li>"Cannot save duplicate record. Please make sure the slot data is unique." The same slot, day and start time already exists.</li>
+</ul>
+<p>The times are not checked as clock times, so <code>975</code> would be accepted. Check what you type.</p>
+<h2 id="8-add-users">8. Add Users<a class="headerlink" href="#8-add-users" title="Permanent link">&para;</a></h2>
+<p><em>Users → Add Users</em></p>
+<p>Use this to create many users, students and staff, from a spreadsheet. For one user, use <strong>Users → New User</strong> instead.</p>
+<p>Before you start, set up the lists the file refers to: departments and programs (section 3), and the roles (section 2).</p>
+<h3 id="the-file">The file<a class="headerlink" href="#the-file" title="Permanent link">&para;</a></h3>
+<p>Save the spreadsheet as <strong>CSV</strong> (comma separated values, UTF-8). The first row must be the column names below, spelled exactly. Use one row per person.</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>org_id,login_id,first_name,last_name,role,department,degree,year_of_entry,email
+<a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>E101,asha.rao,Asha,Rao,FAC,PHY,,,asha.rao@riverside.example
+<a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>S2601,s2601,Meera,Nair,STU,PHY,BSC,2026,meera.nair@riverside.example
+</code></pre></div>
+<table>
+<thead>
+<tr>
+<th>Column</th>
+<th>What to enter</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>org_id</code></td>
+<td>The person's roll number or employee number. Unique, up to 40 characters.</td>
+</tr>
+<tr>
+<td><code>login_id</code></td>
+<td>The id they log in with. Unique, up to 40 characters.</td>
+</tr>
+<tr>
+<td><code>first_name</code>, <code>last_name</code></td>
+<td>The name (up to 100 characters each).</td>
+</tr>
+<tr>
+<td><code>role</code></td>
+<td>A role code from <strong>Roles &amp; Permissions</strong>, in capitals, such as <code>STU</code> or <code>FAC</code>. Required.</td>
+</tr>
+<tr>
+<td><code>department</code></td>
+<td>A department code from <strong>Lists → Departments</strong>.</td>
+</tr>
+<tr>
+<td><code>degree</code></td>
+<td>A program code from <strong>Lists → Degrees</strong>. Leave empty for staff.</td>
+</tr>
+<tr>
+<td><code>year_of_entry</code></td>
+<td>The four-digit year the student joined, such as <code>2026</code>. Leave empty for staff.</td>
+</tr>
+<tr>
+<td><code>email</code></td>
+<td>The person's email address. Unique, up to 150 characters.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="upload">Upload<a class="headerlink" href="#upload" title="Permanent link">&para;</a></h3>
+<ol>
+<li>Press <strong>Choose file</strong> and select the file. The screen shows a preview. The preview reads the columns by their position, so keep them in the order above for it to look right; the upload itself goes by the column names.</li>
+<li>Press <strong>Upload</strong> and confirm.</li>
+</ol>
+<p>AcadStack answers with a count, for example: "Created 5 new users. Updated 0 users: []. Failed 0 records: []".</p>
+<h3 id="what-to-know">What to know<a class="headerlink" href="#what-to-know" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>Wrong rows are skipped; the others are saved.</strong> The message lists each skipped row by its line number in the file, with the reason: an unknown role, department or degree code, a year that is not four digits, or an <code>org_id</code>, <code>login_id</code> or email address already used by someone else. Fix those rows and upload the file again; the rows already saved are then updated, not duplicated.</li>
+<li><strong>A missing column refuses the whole file.</strong> The message names the column.</li>
+<li><strong>A second upload updates.</strong> A row whose <code>org_id</code> or <code>login_id</code> already exists updates that person's details and does not change their password. The message lists them under "Updated".</li>
+<li><strong>New students are marked Registered.</strong> A new user whose role holds <code>roster.student</code> gets the status <strong>Registered</strong>, so the student lookup and bulk enrolment find them. An upload that updates an existing person leaves their status as it is.</li>
+<li><strong>Passwords.</strong> Users start without a usable password; see <a href="#1-first-login">First login</a> for how they set one.</li>
+</ul>
+<h2 id="9-bulk-create-courses">9. Bulk Create Courses<a class="headerlink" href="#9-bulk-create-courses" title="Permanent link">&para;</a></h2>
+<p><em>University → Bulk Create Courses</em> (also under <em>Courses</em>)</p>
+<p>Use this to create your catalogue of courses from a spreadsheet. For a single course, use <strong>Courses → Create New Course</strong>.</p>
+<h3 id="the-file_1">The file<a class="headerlink" href="#the-file_1" title="Permanent link">&para;</a></h3>
+<p>Save as <strong>CSV</strong> (UTF-8), with this first row:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>code,title,ltp,level,freq
+<a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>PHY101,Mechanics,3-1-0-4-4,UG,A
+<a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>PHY102,Optics Lab,0-0-3-3-1.5,UG,
+<a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a>MTH501,Real Analysis,3-0-0-6-3,PG,O
+<a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a>GEN100,Writing Skills,2-0-0-2-2,ALL,E
+</code></pre></div>
+<table>
+<thead>
+<tr>
+<th>Column</th>
+<th>What to enter</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>code</code></td>
+<td>The course code, in whatever format your university uses. Unique, up to 20 characters.</td>
+</tr>
+<tr>
+<td><code>title</code></td>
+<td>The course title, up to 200 characters.</td>
+</tr>
+<tr>
+<td><code>ltp</code></td>
+<td>The credits as numbers joined by dashes, one number for each part of the <code>credit_structure</code> setting (see <a href="#4-settings">Settings</a>); the last number is the credits. With the default <strong>L-T-P-S-C</strong>: lecture, tutorial and practical hours, then self-study hours, then credits, for example <code>3-0-2-6-4</code>. A number may have decimals, such as <code>1.5</code>. Every part is required.</td>
+</tr>
+<tr>
+<td><code>level</code></td>
+<td>Who may take the course: <code>UG</code>, <code>PG</code> or <code>ALL</code> (open to all levels). Capitals or lower case both work.</td>
+</tr>
+<tr>
+<td><code>freq</code></td>
+<td>Optional. The semester frequency, one of the codes in <em>Lists → CourseFreqs</em>. Leave it blank (or omit the column) to leave it unset.</td>
+</tr>
+</tbody>
+</table>
+<p>AcadStack does not work out S or C for you; it stores what you give.</p>
+<h3 id="upload_1">Upload<a class="headerlink" href="#upload_1" title="Permanent link">&para;</a></h3>
+<ol>
+<li>Press <strong>Choose File</strong> and select the file. The screen previews the rows.</li>
+<li>Press <strong>Upload</strong> and confirm. You get "Created new courses successfully!"</li>
+</ol>
+<h3 id="what-to-know_1">What to know<a class="headerlink" href="#what-to-know_1" title="Permanent link">&para;</a></h3>
+<ul>
+<li><strong>The whole file is accepted or refused.</strong> If one row is wrong, no course is created, and the message names the first problem, such as "Course PHY104: ltp must be in the L-T-P-S-C format, one number per part." or "Course PHY103: level must be one of UG, PG, ALL."</li>
+<li><strong>A course code that already exists refuses the file.</strong> The message lists the codes. Remove those rows and upload again. To change an existing course, edit it under <strong>Courses</strong>.</li>
+<li><strong>New courses are created as Approved.</strong> A blank <code>freq</code> column leaves the frequency unset; a value not in <em>Lists → CourseFreqs</em> refuses the file.</li>
+<li>The level also decides who may edit the course: a user with <code>courses.edit:pg</code> edits <code>PG</code> and <code>ALL</code> courses.</li>
+</ul>
+<h2 id="10-manage-batch-advisors">10. Manage Batch Advisors<a class="headerlink" href="#10-manage-batch-advisors" title="Permanent link">&para;</a></h2>
+<p><em>Users → Manage Batch Advisors</em></p>
+<p>A student's <strong>batch advisor</strong> is the faculty member who approves that student's course enrolments. Each student has at most one advisor. You can give the same advisor to a whole batch (one entry year, program and department), to a list of roll numbers, or to any other group of students you can find on this screen.</p>
+<p>Any faculty member can be assigned, from any department. They must belong to a role that holds <code>roster.instructor</code> (see section 2). For a new installation, that is the Faculty role.</p>
+<ol>
+<li>Fill in any of the search fields: <strong>Entry Year</strong>, <strong>Dept.</strong>, <strong>Degree</strong>, <strong>Student name</strong>, <strong>Roll nos.</strong> (separated by commas or spaces; a partial roll number such as <code>2026CS</code> matches every roll number that starts with it), <strong>Current advisor</strong>, or tick <strong>Only students without an advisor</strong>.</li>
+<li>Press <strong>Find</strong>. The table lists the matching students with their current advisor.</li>
+<li>Tick the students to change. The box in the table header ticks them all.</li>
+<li>To assign or replace their advisor, start typing the faculty member's name (at least three letters) in the box above the table, pick them from the list, and press <strong>Assign to selected</strong>. To take the advisor away, press <strong>Remove advisor of selected</strong>. Confirm.</li>
+</ol>
+<p>The table then shows each student's new advisor, and the status bar says how many students changed.</p>
+<p>Newly added students have no advisor until you assign one. Tick <strong>Only students without an advisor</strong> to find them.</p>
+<h2 id="11-a-suggested-order-and-a-final-check">11. A suggested order, and a final check<a class="headerlink" href="#11-a-suggested-order-and-a-final-check" title="Permanent link">&para;</a></h2>
+<p>A workable order for a new university:</p>
+<ol>
+<li>First login and <strong>Roles &amp; Permissions</strong>: add any roles of your own, with their roster permissions.</li>
+<li><strong>Lists</strong>: departments, programs (with their level and printed name), course types, slots, and the other lists. Add <code>A</code> to course frequencies.</li>
+<li><strong>Settings</strong>: institute name and place, web address, help email, and the credit structure if yours is not L-T-P-S-C.</li>
+<li><strong>Academic Events</strong>: the current session, and the next one.</li>
+<li><strong>Grading Scheme</strong>: check the grades, and adjust them. Then add the <strong>Degree Requirements</strong> of each program.</li>
+<li><strong>Course Slot Timings</strong>: the times of every slot.</li>
+<li><strong>Add Users</strong>: staff first, then students.</li>
+<li><strong>Bulk Create Courses</strong>.</li>
+<li><strong>Manage Batch Advisors</strong>.</li>
+</ol>
+<p>To check that it all hangs together, offer a course for enrolment under <strong>Courses → Offer a Course For Enrolment</strong> and see that:</p>
+<ul>
+<li>the session, department and slot you set up appear in the drop-downs;</li>
+<li>the instructor you search for can be chosen;</li>
+<li>when you enrol a test student, they are found by their roll number.</li>
+</ul>
+<p>If something you set up does not appear, the usual causes are a hidden list item, a student who is not marked Registered, a role without the matching roster permission, or a slot with no timings.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.tabs", "navigation.sections", "navigation.top", "navigation.instant", "toc.follow", "search.suggest", "search.highlight", "content.code.copy", "content.action.edit", "content.action.view"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>

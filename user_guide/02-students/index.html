@@ -1,0 +1,1440 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Documentation for AcadStack, a system for managing academic information at a university.">
+      
+      
+      
+        <link rel="canonical" href="https://acadstack.github.io/user_guide/02-students/">
+      
+      
+        <link rel="prev" href="../01-getting-started/">
+      
+      
+        <link rel="next" href="../03-faculty-and-advisors/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>2. Students - AcadStack</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#2-students" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../.." title="AcadStack" class="md-header__button md-logo" aria-label="AcadStack" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            AcadStack
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              2. Students
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m14.3 16-.7-2h-3.2l-.7 2H7.8L11 7h2l3.2 9zM20 8.69V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12zm-9.15 3.96h2.3L12 9z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_2" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to system preference"  type="radio" name="__palette" id="__palette_2">
+    
+      <label class="md-header__button md-icon" title="Switch to system preference" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/acadstack/acadstack" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    acadstack/acadstack
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Home
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../" class="md-tabs__link">
+          
+  
+  
+  User guide
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../university_setup/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Setting up your university
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../architecture/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Architecture
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="https://github.com/acadstack/acadstack/blob/main/README.md" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Developer guide
+
+      </a>
+    </li>
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="AcadStack" class="md-nav__button md-logo" aria-label="AcadStack" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    AcadStack
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/acadstack/acadstack" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    acadstack/acadstack
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    User guide
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    User guide
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../01-getting-started/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Getting started
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Students
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Students
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#contents" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Contents
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#what-you-can-do" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What you can do
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#dates-that-decide-what-you-can-do" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Dates that decide what you can do
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#submitting-your-fee-payment-details" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Submitting your fee payment details
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#finding-courses" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Finding courses
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#enrolling-in-courses" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Enrolling in courses
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#following-your-enrolment" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Following your enrolment
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#dropping-or-withdrawing-from-a-course" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Dropping or withdrawing from a course
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#your-student-record" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Your Student Record
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#attendance" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Attendance
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#course-feedback" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Course feedback
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#doctoral-committee-phd-students" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Doctoral committee (PhD students)
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../03-faculty-and-advisors/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. Faculty and advisors
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../04-academic-office-hod-dean/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. Academic office, HOD and Dean
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../05-reference/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5. Reference
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../university_setup/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Setting up your university
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../architecture/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Architecture
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="https://github.com/acadstack/acadstack/blob/main/README.md" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Developer guide
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#contents" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Contents
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#what-you-can-do" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What you can do
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#dates-that-decide-what-you-can-do" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Dates that decide what you can do
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#submitting-your-fee-payment-details" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Submitting your fee payment details
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#finding-courses" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Finding courses
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#enrolling-in-courses" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Enrolling in courses
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#following-your-enrolment" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Following your enrolment
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#dropping-or-withdrawing-from-a-course" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Dropping or withdrawing from a course
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#your-student-record" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Your Student Record
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#attendance" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Attendance
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#course-feedback" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Course feedback
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#doctoral-committee-phd-students" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Doctoral committee (PhD students)
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+    <a href="https://github.com/acadstack/acadstack/edit/main/docs/user_guide/02-students.md" title="Edit this page" class="md-content__button md-icon" rel="edit">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M10 20H6V4h7v5h5v3.1l2-2V8l-6-6H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h4zm10.2-7c.1 0 .3.1.4.2l1.3 1.3c.2.2.2.6 0 .8l-1 1-2.1-2.1 1-1c.1-.1.2-.2.4-.2m0 3.9L14.1 23H12v-2.1l6.1-6.1z"/></svg>
+    </a>
+  
+  
+    
+      
+    
+    <a href="https://github.com/acadstack/acadstack/raw/main/docs/user_guide/02-students.md" title="View source of this page" class="md-content__button md-icon">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M17 18c.56 0 1 .44 1 1s-.44 1-1 1-1-.44-1-1 .44-1 1-1m0-3c-2.73 0-5.06 1.66-6 4 .94 2.34 3.27 4 6 4s5.06-1.66 6-4c-.94-2.34-3.27-4-6-4m0 6.5a2.5 2.5 0 0 1-2.5-2.5 2.5 2.5 0 0 1 2.5-2.5 2.5 2.5 0 0 1 2.5 2.5 2.5 2.5 0 0 1-2.5 2.5M9.27 20H6V4h7v5h5v4.07c.7.08 1.36.25 2 .49V8l-6-6H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h4.5a8.2 8.2 0 0 1-1.23-2"/></svg>
+    </a>
+  
+
+
+<h1 id="2-students">2. Students<a class="headerlink" href="#2-students" title="Permanent link">&para;</a></h1>
+<p>This chapter is for students. It covers your academic record, finding and enrolling in courses, dropping or withdrawing, attendance, course feedback, fees and, for doctoral students, the doctoral committee.</p>
+<p>Read <a href="../01-getting-started/">chapter 1</a> first if you have not signed in before.</p>
+<h2 id="contents">Contents<a class="headerlink" href="#contents" title="Permanent link">&para;</a></h2>
+<ol>
+<li><a href="#what-you-can-do">What you can do</a></li>
+<li><a href="#dates-that-decide-what-you-can-do">Dates that decide what you can do</a></li>
+<li><a href="#submitting-your-fee-payment-details">Submitting your fee payment details</a></li>
+<li><a href="#finding-courses">Finding courses</a></li>
+<li><a href="#enrolling-in-courses">Enrolling in courses</a></li>
+<li><a href="#following-your-enrolment">Following your enrolment</a></li>
+<li><a href="#dropping-or-withdrawing-from-a-course">Dropping or withdrawing from a course</a></li>
+<li><a href="#your-student-record">Your Student Record</a></li>
+<li><a href="#attendance">Attendance</a></li>
+<li><a href="#course-feedback">Course feedback</a></li>
+<li><a href="#doctoral-committee-phd-students">Doctoral committee (PhD students)</a></li>
+</ol>
+<h2 id="what-you-can-do">What you can do<a class="headerlink" href="#what-you-can-do" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Menu item</th>
+<th>Use it to</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><em>Student Record</em></td>
+<td>See your details, every course you have taken, grades, attendance, the documents kept for you and your fee payment records. Drop or withdraw from courses.</td>
+</tr>
+<tr>
+<td><em>Courses → Courses Offered For Enrolment</em></td>
+<td>Find the courses offered in a session and request enrolment.</td>
+</tr>
+<tr>
+<td><em>Courses → Slotwise Courses</em></td>
+<td>See the courses of a session grouped by timetable slot.</td>
+</tr>
+<tr>
+<td><em>Courses → Courses Available For Offering</em></td>
+<td>Browse the course catalogue.</td>
+</tr>
+<tr>
+<td><em>Courses → Course Feedback</em></td>
+<td>Give feedback about your instructors.</td>
+</tr>
+<tr>
+<td><em>Fees → Fees Payment Record</em></td>
+<td>Submit and see your fee payment details.</td>
+</tr>
+<tr>
+<td><em>University → Academic Events</em></td>
+<td>See the dates of the academic session.</td>
+</tr>
+<tr>
+<td><em>Users → Profile Photo</em></td>
+<td>Upload your photo (see <a href="../01-getting-started/#your-profile-photo">chapter 1</a>).</td>
+</tr>
+<tr>
+<td><em>PhD → Doctoral Committees</em>, <em>PhD → Progress Reports</em></td>
+<td>PhD students only: see your doctoral committee and the progress reports on you.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="dates-that-decide-what-you-can-do">Dates that decide what you can do<a class="headerlink" href="#dates-that-decide-what-you-can-do" title="Permanent link">&para;</a></h2>
+<p>Most actions work only inside a date window set by the academic office for each session. Open <em>University → Academic Events</em>. It lists the academic sessions, newest first, with their dates and whether each is <strong>Current</strong>, <strong>Upcoming</strong>, <strong>Past</strong> or <strong>Closed</strong>. Press the name of a session to see its dates. <strong>All sessions</strong>, at the top of that page, takes you back to the list.</p>
+<p><img alt="The dates of one session" src="../../images/user_guide/student-academic-events.png" /></p>
+<table>
+<thead>
+<tr>
+<th>Event on the screen</th>
+<th>What it opens</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Course pre-registration, Course add/drop</td>
+<td>Enrolling in courses for credit, and dropping a course.</td>
+</tr>
+<tr>
+<td>Course withdrawal</td>
+<td>Withdrawing from a course, and enrolling as an <strong>Audit</strong>.</td>
+</tr>
+<tr>
+<td>Midsem course feedback, Course feedback</td>
+<td>Submitting the mid-semester and the end-semester feedback.</td>
+</tr>
+<tr>
+<td>Result declaration</td>
+<td>A single date. From it you see your grades for the session and can download its grade sheet.</td>
+</tr>
+</tbody>
+</table>
+<p>Outside a window, AcadStack refuses the action with a message such as "Course enrolment/add not open for 2026-I". Wait for the window, or contact the academic office. An event marked <strong>Not held</strong> does not happen in that session: for example, a session without <strong>Course withdrawal</strong> has no withdrawal window.</p>
+<h2 id="submitting-your-fee-payment-details">Submitting your fee payment details<a class="headerlink" href="#submitting-your-fee-payment-details" title="Permanent link">&para;</a></h2>
+<p>Your university may ask you to record your semester fee payment before you enrol. If it does, a request to enrol without it fails with the message:</p>
+<blockquote>
+<p>Semester registration fees payment details/proof are required before submitting enrolment requests! Kindly submit the necessary details first.</p>
+</blockquote>
+<ol>
+<li>Open <em>Fees → Fees Payment Record</em>.</li>
+<li>Choose the <strong>Academic Session</strong>, enter the <strong>Amount</strong>, <strong>Trans. No.</strong>, <strong>Trans. Date</strong> and <strong>Bank</strong>.</li>
+<li>Under <strong>Transaction Proof (.jpg file)</strong> press <strong>Choose File</strong> and pick a scan or photo of the receipt (a .jpg file).</li>
+<li>Press <strong>Save</strong> and confirm.</li>
+</ol>
+<p><img alt="Fees payment record, after saving" src="../../images/user_guide/student-fees-saved.png" /></p>
+<p>The record appears in the table below the form, with a thumbnail of the proof. The same records, and the same form, are also on the <strong>Fees</strong> tab of your Student Record.</p>
+<p><strong>What to know</strong></p>
+<ul>
+<li>You cannot edit a saved record. To correct it, press <strong>Delete</strong> on that row and save it again.</li>
+<li>Only one record with the same session, transaction number, date, amount and bank can be saved.</li>
+</ul>
+<h2 id="finding-courses">Finding courses<a class="headerlink" href="#finding-courses" title="Permanent link">&para;</a></h2>
+<p>Open <em>Courses → Courses Offered For Enrolment</em>. Fill in any of the search fields, then press the magnifier button. The eraser button clears the form.</p>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Offering Department</td>
+<td>The department that offers the course.</td>
+</tr>
+<tr>
+<td>Code, Title</td>
+<td>Part of the course code or title.</td>
+</tr>
+<tr>
+<td>Acad session</td>
+<td>The session. Tick <strong>Other</strong> to type a session that is not in the list.</td>
+</tr>
+<tr>
+<td>Instructor</td>
+<td>Part of an instructor's name.</td>
+</tr>
+<tr>
+<td>Status</td>
+<td><strong>Enrolling</strong> and <strong>Running</strong> offerings accept enrolment.</td>
+</tr>
+</tbody>
+</table>
+<p>All the fields you fill are used together, so use fewer to see more. Each result shows the credits, status, session, enrolment so far, the department, the slot and the instructors. Open a course title for its details.</p>
+<p><em>Courses → Slotwise Courses</em> lists a session's courses grouped by slot, which helps you avoid timetable clashes.</p>
+<p><img alt="Slotwise Courses" src="../../images/user_guide/student-slotwise.png" /></p>
+<p><em>Courses → Courses Available For Offering</em> is the catalogue of courses. A course can be offered in a session only if it is in the catalogue. Its search has the same <strong>Credits</strong> field.</p>
+<p><img alt="Searching the course catalogue" src="../../images/user_guide/student-available-courses.png" /></p>
+<h2 id="enrolling-in-courses">Enrolling in courses<a class="headerlink" href="#enrolling-in-courses" title="Permanent link">&para;</a></h2>
+<p>Your enrolment is a <strong>request</strong>. It must be approved before you are enrolled (see <a href="#following-your-enrolment">Following your enrolment</a>).</p>
+<ol>
+<li>Open <em>Courses → Courses Offered For Enrolment</em>, and search for the <strong>Enrolling</strong> or <strong>Running</strong> offerings of the session.</li>
+<li>Tick the box in front of each course you want. A course you have already passed has a box you cannot tick: one you took for credit and got a grade that earns credit. A course you only audited, or passed without earning credit, can be taken again.</li>
+<li>Press <strong>Action</strong> at the top of the results and choose the kind of enrolment:</li>
+<li><strong>Credit</strong>, the normal choice;</li>
+<li><strong>Credit for Minor</strong> or <strong>Credit for Concent.</strong>, for a course you take for a minor or a concentration (ask your advisor which one applies);</li>
+<li><strong>Audit</strong>, to attend without credit.</li>
+</ol>
+<p>Your university may not offer all of these, and may call them by other names.</p>
+<p><img alt="Choosing the enrolment type" src="../../images/user_guide/student-enrol-select.png" /></p>
+<ol>
+<li>AcadStack names the courses requested, for example "Requested enrolment in CS201, MA102. The request now awaits approval of the course instructor and then of your advisor. Check its status in Student Record."</li>
+</ol>
+<p><img alt="The request was accepted" src="../../images/user_guide/student-enrol-requested.png" /></p>
+<p><strong>What to know</strong></p>
+<ul>
+<li>Credit enrolments need the <strong>Course pre-registration</strong> or <strong>Course add/drop</strong> window to be open. <strong>Audit</strong> needs the <strong>Course withdrawal</strong> window.</li>
+<li>You can request several courses at once. A course that is not offered for your programme and entry year is left out, and the message lists it under "Not requested:"; the other courses are still requested. If any other check fails (a closed window, a slot clash, the credit limit, a slot without timings), nothing from that request is saved. Read the message, fix the cause, and try again.</li>
+<li>The total credits you can take in a session are limited (24 unless your university has changed it). Over the limit AcadStack says "Max. 24 credits allowed! Please remove course enrolments."</li>
+<li>Two courses whose slots overlap in the week cannot both be taken. The message, "Course ... clashes with a course you have already requested or are enrolled in (...)", lists the clashing slots, days and times. Untick one of the clashing courses and try again.</li>
+</ul>
+<p>Messages you may meet when you request:</p>
+<table>
+<thead>
+<tr>
+<th>Message</th>
+<th>What it means</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Semester registration fees payment details/proof are required...</td>
+<td>Save your fee payment details first.</td>
+</tr>
+<tr>
+<td>Course enrolment/add not open for 2026-I</td>
+<td>The add/drop window is closed.</td>
+</tr>
+<tr>
+<td>Course enrolment/Audit not open for 2026-I</td>
+<td>The withdrawal window is closed, and audit enrolment uses it.</td>
+</tr>
+<tr>
+<td>Slot timing not setup for slot: '...'. Please contact the administrator.</td>
+<td>The academic office has not entered the timings of that slot. Tell them.</td>
+</tr>
+<tr>
+<td>Course ... is not offered for (your degree, year and department). Kindly check the Crediting Categorization of the ...</td>
+<td>The course is not in the course list for your programme and entry year. Ask your advisor or the academic office.</td>
+</tr>
+<tr>
+<td>Course ... is not offered for ... You took it before (in ...). To take it again, entry year ... must be added ...</td>
+<td>You are repeating the course, but this offering lists only other entry years. Ask the academic office or the course coordinator to add your entry year to the offering's crediting categorization, then request the course again.</td>
+</tr>
+<tr>
+<td>You already have an enrolment or a pending request for one of the selected courses. ...</td>
+<td>You already asked for it. Check its status in your Student Record.</td>
+</tr>
+<tr>
+<td>... No enrolment request was made.</td>
+<td>None of the courses you ticked is offered for your programme and entry year. The start of the message says why for each.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="following-your-enrolment">Following your enrolment<a class="headerlink" href="#following-your-enrolment" title="Permanent link">&para;</a></h2>
+<p>An enrolment passes through these steps:</p>
+<ol>
+<li><strong>Pending Instructor Approval</strong>: your request is waiting for the course instructor.</li>
+<li><strong>Pending Advisor Approval</strong>: the instructor approved, and your batch advisor is next.</li>
+<li><strong>Enrolled</strong>: the advisor approved. You are in the course.</li>
+</ol>
+<p>At either step it can instead end as <strong>Instructor Rejected</strong>, <strong>Advisor Rejected</strong> or <strong>Academic section Rejected</strong>. You can also end it yourself: <strong>Dropped by Student</strong> or <strong>Withdrawn by Student</strong>. When your request is saved, AcadStack emails both you and the course instructor.</p>
+<p>Open <em>Student Record</em> to see the status. It opens with <strong>Show only Enrolled</strong> ticked. Untick it to see requests that are still pending or have ended.</p>
+<p><img alt="A pending request on the Student Record" src="../../images/user_guide/student-record-pending.png" /></p>
+<p>The home page reminds you to contact the course instructor directly for any change to your enrolment requests.</p>
+<h2 id="dropping-or-withdrawing-from-a-course">Dropping or withdrawing from a course<a class="headerlink" href="#dropping-or-withdrawing-from-a-course" title="Permanent link">&para;</a></h2>
+<ol>
+<li>Open <em>Student Record</em>, and untick <strong>Show only Enrolled</strong> if the course is not listed.</li>
+<li>On the course's row press <strong>Action</strong>, then choose <strong>Drop Course</strong> or <strong>Withdraw Course</strong>.</li>
+<li>Confirm the question "Confirm course drop?" (or withdraw).</li>
+</ol>
+<p><img alt="The Action menu on a course" src="../../images/user_guide/student-record-action.png" /></p>
+<p><strong>What to know</strong></p>
+<ul>
+<li><strong>Drop Course</strong> is allowed in the add/drop window. <strong>Withdraw Course</strong> is allowed in the withdrawal window. An option that is not open now is greyed out.</li>
+<li>An audited course can be dropped or withdrawn only in the withdrawal window.</li>
+<li>The Action menu shows only for courses that are <strong>Enrolling</strong> or <strong>Running</strong> and are not already dropped or withdrawn.</li>
+<li>You can change only your own enrolments.</li>
+</ul>
+<h2 id="your-student-record">Your Student Record<a class="headerlink" href="#your-student-record" title="Permanent link">&para;</a></h2>
+<p><em>Student Record</em> has your details at the top (name, roll number, degree, department, year of entry, category, status) and three tabs: <strong>Academics</strong>, <strong>Documents</strong> and <strong>Fees</strong>.</p>
+<p><strong>Academics</strong> lists your courses grouped by kind of enrolment (Credit, Credit for Concent., Credit for Minor), then by session. A dark bar above each session shows the session's <strong>SGPA</strong>, <strong>Credits registered</strong>, <strong>Earned Credits</strong>, <strong>Cumul. Earned Credits</strong> and <strong>CGPA</strong>. For each course you see:</p>
+<table>
+<thead>
+<tr>
+<th>Column</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Course</td>
+<td>Code, title and credit structure (for example L-T-P-S-C, the last number being the credits), with the offering's status.</td>
+</tr>
+<tr>
+<td>Enrol.</td>
+<td>Credit, Audit and so on.</td>
+</tr>
+<tr>
+<td>Enrol. status</td>
+<td>Where the enrolment stands (see <a href="#following-your-enrolment">Following your enrolment</a>).</td>
+</tr>
+<tr>
+<td>Course cat.</td>
+<td>The category of the course for your programme.</td>
+</tr>
+<tr>
+<td>Grade</td>
+<td>Your grade. Some grades may still be waiting for approval by the senate. The records confirmed by the academic section take precedence over what is shown here.</td>
+</tr>
+<tr>
+<td>Attd.</td>
+<td>Your attendance percentage. Open it for the dates.</td>
+</tr>
+</tbody>
+</table>
+<p>Once a session's results are declared, its bar has a <strong>Grade sheet</strong> button that downloads your grade card for that semester as a PDF (summer terms, supplementary exams and other non-regular sessions have none: their results appear on the card of the semester each course belongs to). <strong>Transcript</strong>, above the sessions, downloads your transcript of all semesters, with the results declared so far. Until a session's results are declared the grades show as NA. If the bar says <strong>Result withheld</strong>, your grades for that session are not released yet; contact the academic section. If it says your result is shown once you submit the end-semester feedback, submit the feedback for all your courses under <em>Courses → Course Feedback</em>. If the feedback period is over, contact the academic section.</p>
+<p><strong>Documents</strong> lists the files that the academic office or your teachers have kept for you, with their description, who uploaded them and when. Open a file name to see the file. Only the person who uploaded a document can delete it. Your fee payment proofs are not here: they are on the <strong>Fees</strong> tab.</p>
+<p><img alt="The Documents tab" src="../../images/user_guide/student-record-documents.png" /></p>
+<p><strong>Fees</strong> shows your fee payment records, with the form to add one, the same as <em>Fees → Fees Payment Record</em> (see <a href="#submitting-your-fee-payment-details">Submitting your fee payment details</a>).</p>
+<p>Your details at the top are read-only. If something is wrong, ask the academic office to correct it.</p>
+<h2 id="attendance">Attendance<a class="headerlink" href="#attendance" title="Permanent link">&para;</a></h2>
+<p>Press the percentage in the <strong>Attd.</strong> column of the Student Record to see the attendance for that course by date and class (lecture, tutorial or lab): <strong>P</strong> for present, with the classroom photos if the instructor marked attendance from photos. Open a photo to see your face marked in it. You cannot change attendance. If a mark is wrong, speak to the instructor.</p>
+<h2 id="course-feedback">Course feedback<a class="headerlink" href="#course-feedback" title="Permanent link">&para;</a></h2>
+<p>Feedback is anonymous. Your instructors never see who wrote it.</p>
+<ol>
+<li>Open <em>Courses → Course Feedback</em>.</li>
+<li>Choose the <strong>Feedback type</strong>: <strong>Mid-sem</strong> or <strong>End-sem</strong>. AcadStack loads the form that is currently active. If the academic office has not made a form of that type active, you see "Requested feedback form not found!".</li>
+<li>Choose the <strong>course instructor</strong>. The list holds only the instructors of your enrolled courses whose feedback you have not yet given.</li>
+<li>Answer every question marked with <code>*</code>. Questions that allow several answers show checkboxes.</li>
+<li>Press <strong>Submit</strong> and confirm.</li>
+</ol>
+<p><img alt="The feedback form" src="../../images/user_guide/student-course-feedback.png" /></p>
+<p>AcadStack shows "Feedback successfully submitted!". The form can be filled in at any time, but it is accepted only while the matching window is open (<strong>Midsem course feedback</strong> for Mid-sem, <strong>Course feedback</strong> for End-sem). Outside the window you get "Feedback MID_SEM_FB not open for 2026-I." (or END_SEM_FB). Once you submit, that instructor then disappears from the list for that feedback type, because feedback for one instructor can be given only once. If the list is empty, you have nothing pending ("You do not seem to have any pending feedback!").</p>
+<p>Choose the instructors whose classes you attended, one at a time, when a course has more than one.</p>
+<h2 id="doctoral-committee-phd-students">Doctoral committee (PhD students)<a class="headerlink" href="#doctoral-committee-phd-students" title="Permanent link">&para;</a></h2>
+<p>If your programme is PhD, the menu bar has a <strong>PhD</strong> menu. Open <em>PhD → Doctoral Committees</em> to see your doctoral committee (DC) with its members and status: Draft, Submitted to HoD, Forwarded to Dean, Returned to Supervisor, Approved or Returned to HoD. Press <strong>Open</strong> to see it in full. Your supervisor forms the committee and it is approved by the head of department and the dean. You can only look at your own committee.</p>
+<p>Progress reports are written by your committee members, not by you. <em>PhD → Progress Reports</em> shows the reports on you once your committee chair has approved them; press <strong>Open</strong> to read one. You cannot change them.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.sections", "navigation.top", "navigation.instant", "toc.follow", "search.suggest", "search.highlight", "content.code.copy", "content.action.edit", "content.action.view"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>
