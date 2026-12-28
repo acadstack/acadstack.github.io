@@ -1,0 +1,1822 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Documentation for AcadStack, a system for managing academic information at a university.">
+      
+      
+      
+        <link rel="canonical" href="https://acadstack.github.io/installation/">
+      
+      
+        <link rel="prev" href="../user_guide/05-reference/">
+      
+      
+        <link rel="next" href="../university_setup/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>Installation - AcadStack</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+    
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#installing-acadstack" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="AcadStack" class="md-header__button md-logo" aria-label="AcadStack" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            AcadStack
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Installation
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m14.3 16-.7-2h-3.2l-.7 2H7.8L11 7h2l3.2 9zM20 8.69V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12zm-9.15 3.96h2.3L12 9z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_2" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Switch to system preference"  type="radio" name="__palette" id="__palette_2">
+    
+      <label class="md-header__button md-icon" title="Switch to system preference" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/acadstack/acadstack" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    acadstack/acadstack
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href=".." class="md-tabs__link">
+        
+  
+  
+    
+  
+  Home
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../user_guide/" class="md-tabs__link">
+          
+  
+  
+  User guide
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    <li class="md-tabs__item md-tabs__item--active">
+      <a href="./" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Installation
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../university_setup/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Setting up your university
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../architecture/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Architecture
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../development/" class="md-tabs__link">
+        
+  
+  
+    
+  
+  Developer guide
+
+      </a>
+    </li>
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="AcadStack" class="md-nav__button md-logo" aria-label="AcadStack" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    AcadStack
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/acadstack/acadstack" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    acadstack/acadstack
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    User guide
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    User guide
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../user_guide/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../user_guide/01-getting-started/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    1. Getting started
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../user_guide/02-students/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2. Students
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../user_guide/03-faculty-and-advisors/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    3. Faculty and advisors
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../user_guide/04-academic-office-hod-dean/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    4. Academic office, HOD and Dean
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../user_guide/05-reference/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    5. Reference
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Installation
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Installation
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#contents" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Contents
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1-decide-and-request-first" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Decide and request first
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. Decide and request first">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#the-email-account" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The email account
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-server" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Server
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-prepare-the-operating-system" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Prepare the operating system
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-install-docker" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Install Docker
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-configure-and-start" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Configure and start
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-https" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. HTTPS
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-first-login-and-email" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. First login and email
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-backups" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8. Backups
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="8. Backups">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#restore" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Restore
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-monitoring-and-load-test" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9. Monitoring and load test
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#10-set-up-the-university" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10. Set up the university
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#11-go-live-check-and-routine-work" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        11. Go-live check and routine work
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="11. Go-live check and routine work">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#upgrade-acadstack" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Upgrade AcadStack
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#go-back-to-the-old-version" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Go back to the old version
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../university_setup/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Setting up your university
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../architecture/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Architecture
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../development/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Developer guide
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#contents" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Contents
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#1-decide-and-request-first" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1. Decide and request first
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="1. Decide and request first">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#the-email-account" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The email account
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-server" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        2. Server
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-prepare-the-operating-system" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3. Prepare the operating system
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-install-docker" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        4. Install Docker
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-configure-and-start" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        5. Configure and start
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#6-https" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6. HTTPS
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#7-first-login-and-email" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7. First login and email
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#8-backups" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        8. Backups
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="8. Backups">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#restore" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Restore
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#9-monitoring-and-load-test" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        9. Monitoring and load test
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#10-set-up-the-university" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        10. Set up the university
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#11-go-live-check-and-routine-work" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        11. Go-live check and routine work
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="11. Go-live check and routine work">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#upgrade-acadstack" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Upgrade AcadStack
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#go-back-to-the-old-version" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Go back to the old version
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+    
+      
+    
+    <a href="https://github.com/acadstack/acadstack/raw/main/docs/installation.md" title="View source of this page" class="md-content__button md-icon">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M17 18c.56 0 1 .44 1 1s-.44 1-1 1-1-.44-1-1 .44-1 1-1m0-3c-2.73 0-5.06 1.66-6 4 .94 2.34 3.27 4 6 4s5.06-1.66 6-4c-.94-2.34-3.27-4-6-4m0 6.5a2.5 2.5 0 0 1-2.5-2.5 2.5 2.5 0 0 1 2.5-2.5 2.5 2.5 0 0 1 2.5 2.5 2.5 2.5 0 0 1-2.5 2.5M9.27 20H6V4h7v5h5v4.07c.7.08 1.36.25 2 .49V8l-6-6H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h4.5a8.2 8.2 0 0 1-1.23-2"/></svg>
+    </a>
+  
+
+
+<h1 id="installing-acadstack">Installing AcadStack<a class="headerlink" href="#installing-acadstack" title="Permanent link">&para;</a></h1>
+<p>This guide takes you from an empty server to AcadStack running at <code>https://acadstack.example.edu/acadstack/</code>, with email, HTTPS, backups and a tested restore.</p>
+<p>It is for a new installation of version 1.0.0. The system administrator does steps 1 to 9 and 11, and the academic office does step 10. To try AcadStack on your own computer, use the <a href="https://github.com/acadstack/acadstack/blob/main/DEMO_DEPLOY.md">demo steps</a> instead.</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>Browser --443--&gt; nginx (host) --&gt; 127.0.0.1:5300 backend --&gt; db (Postgres 17)
+<a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>                                                         --&gt; frec_service (faces)
+</code></pre></div>
+<h2 id="contents">Contents<a class="headerlink" href="#contents" title="Permanent link">&para;</a></h2>
+<ol>
+<li><a href="#1-decide-and-request-first">Decide and request first</a></li>
+<li><a href="#2-server">Server</a></li>
+<li><a href="#3-prepare-the-operating-system">Prepare the operating system</a></li>
+<li><a href="#4-install-docker">Install Docker</a></li>
+<li><a href="#5-configure-and-start">Configure and start</a></li>
+<li><a href="#6-https">HTTPS</a></li>
+<li><a href="#7-first-login-and-email">First login and email</a></li>
+<li><a href="#8-backups">Backups</a></li>
+<li><a href="#9-monitoring-and-load-test">Monitoring and load test</a></li>
+<li><a href="#10-set-up-the-university">Set up the university</a></li>
+<li><a href="#11-go-live-check-and-routine-work">Go-live check and routine work</a></li>
+</ol>
+<p>Replace <code>acadstack.example.edu</code> and the other <code>example.edu</code> names, and everything in <code>&lt;ANGLE BRACKETS&gt;</code>, with your own values.</p>
+<h2 id="1-decide-and-request-first">1. Decide and request first<a class="headerlink" href="#1-decide-and-request-first" title="Permanent link">&para;</a></h2>
+<p>These can take days to arrive, so ask for them before you start.</p>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Needed for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Host name, e.g. <code>acadstack.example.edu</code>, with a DNS record pointing to the server</td>
+<td>Everything</td>
+</tr>
+<tr>
+<td>TLS certificate: Let's Encrypt if port 80 of the server can be reached from the internet, otherwise from your institution</td>
+<td>Step 6</td>
+</tr>
+<tr>
+<td>Email account for sending (see below)</td>
+<td>Sign-in codes, password resets, daily summaries, alerts</td>
+</tr>
+<tr>
+<td>Backup storage on another machine</td>
+<td>Step 8</td>
+</tr>
+<tr>
+<td>Your network's public outgoing addresses, from the network team</td>
+<td>Step 6</td>
+</tr>
+<tr>
+<td>A decision on face recognition. It stores students' photos and face data, so get your institution's privacy approval and the students' consent first</td>
+<td>Step 5</td>
+</tr>
+<tr>
+<td>Named owners for the server, the backups and the academic setup</td>
+<td>Handover</td>
+</tr>
+</tbody>
+</table>
+<h3 id="the-email-account">The email account<a class="headerlink" href="#the-email-account" title="Permanent link">&para;</a></h3>
+<p>The account must meet all of these:</p>
+<ul>
+<li>It logs in with a user name and password on a <strong>STARTTLS</strong> port, normally 587. Port 465 and relays without a login do not work.</li>
+<li>It allows about 15 connections at the same time.</li>
+<li>Its daily limit covers your busiest day, normally during enrolment.</li>
+<li>Its sender address has SPF and DKIM set up, or sign-in codes may land in spam. Ask your mail administrator.</li>
+</ul>
+<p>Estimated emails on an enrolment day:</p>
+<table>
+<thead>
+<tr>
+<th>Users</th>
+<th>Likely</th>
+<th>Maximum</th>
+<th>Added by an attack, at most</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2,000</td>
+<td>2,000</td>
+<td>4,700</td>
+<td>2,400</td>
+</tr>
+<tr>
+<td>5,000</td>
+<td>4,900</td>
+<td>11,900</td>
+<td>6,000</td>
+</tr>
+<tr>
+<td>10,000</td>
+<td>9,800</td>
+<td>23,700</td>
+<td>12,000</td>
+</tr>
+<tr>
+<td>15,000</td>
+<td>14,600</td>
+<td>35,600</td>
+<td>18,000</td>
+</tr>
+<tr>
+<td>20,000</td>
+<td>19,500</td>
+<td>47,400</td>
+<td>24,000</td>
+</tr>
+</tbody>
+</table>
+<p>"Likely" assumes that 30% of sign-ins use an emailed code, and "maximum" that all of them do. The last column is what somebody could cause by requesting codes for guessed login ids all day, with the limit set as in step 7.</p>
+<table>
+<thead>
+<tr>
+<th>Kind of account</th>
+<th>Suitable?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Bulk email service (such as Amazon SES or SendGrid), or your institution's own mail server</td>
+<td>Yes, for any size, if its limits cover the table above</td>
+</tr>
+<tr>
+<td>Google Workspace mailbox with an app password</td>
+<td>Only up to about 800 users: <a href="https://knowledge.workspace.google.com/admin/gmail/gmail-sending-limits-in-google-workspace">Google allows 2,000 messages a day</a></td>
+</tr>
+<tr>
+<td>Microsoft 365 mailbox</td>
+<td>No. Microsoft <a href="https://techcommunity.microsoft.com/blog/exchange/reminder-smtp-auth-basic-authentication-will-be-disabled-by-default-soon/4583078">starts switching off password logins for sending</a> at the end of January 2027, and AcadStack logs in with a password</td>
+</tr>
+</tbody>
+</table>
+<p>New accounts at bulk email services often start with a low limit. Ask the service to raise it well before the first enrolment.</p>
+<h2 id="2-server">2. Server<a class="headerlink" href="#2-server" title="Permanent link">&para;</a></h2>
+<p>One Linux server runs everything. It must be <strong>x86-64 (amd64)</strong>, because the published images do not support ARM.</p>
+<table>
+<thead>
+<tr>
+<th>Students</th>
+<th>CPU</th>
+<th>RAM</th>
+<th>SSD</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Up to 5,000</td>
+<td>4 cores</td>
+<td>8 GB</td>
+<td>200 GB</td>
+</tr>
+<tr>
+<td>5,000 to 20,000</td>
+<td>8 cores</td>
+<td>16 GB</td>
+<td>500 GB</td>
+</tr>
+</tbody>
+</table>
+<p>These are planning estimates, not measurements. Confirm them with the load test in step 9.</p>
+<ul>
+<li>Prefer <strong>faster cores over more cores</strong>. The backend is a single process and keeps sign-in data in memory, so do not run several copies of it. More cores help the database and face recognition.</li>
+<li>Classroom photos use most of the disk. For example, 50 classes a day × 3 photos × 1 MB × 180 days is about 27 GB a year.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>On campus</th>
+<th>Cloud</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Machine</td>
+<td>A VM on a redundant host, or a server with mirrored (RAID 1) SSDs, two power supplies and a UPS</td>
+<td>A general-purpose VM with a fixed public IP address. Avoid burstable types</td>
+</tr>
+<tr>
+<td>Firewall</td>
+<td>Campus firewall: ports 80 and 443 open to users, port 22 only from the admin network</td>
+<td>The same rules in the security group</td>
+</tr>
+<tr>
+<td>Extra protection</td>
+<td>VM snapshots, if available</td>
+<td>Daily disk snapshots</td>
+</tr>
+<tr>
+<td>Backup copy</td>
+<td>Another building, or cloud storage</td>
+<td>Another region or account</td>
+</tr>
+</tbody>
+</table>
+<p>Snapshots do not replace the backups in step 8.</p>
+<p>These connections must be allowed out:</p>
+<ul>
+<li>From the server: Docker Hub, <code>download.docker.com</code>, <code>github.com</code>, the Ubuntu package servers, your mail server, Let's Encrypt, and <code>fonts.cdnfonts.com</code> (a font for degree certificates).</li>
+<li>From the users' browsers: <code>cdn.jsdelivr.net</code>. Without it the pages lose their styling.</li>
+</ul>
+<h2 id="3-prepare-the-operating-system">3. Prepare the operating system<a class="headerlink" href="#3-prepare-the-operating-system" title="Permanent link">&para;</a></h2>
+<p>Install Ubuntu Server 24.04 LTS, with an admin user who logs in with an SSH key. Then:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>sudo<span class="w"> </span>apt<span class="w"> </span>update<span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span>sudo<span class="w"> </span>apt<span class="w"> </span>full-upgrade<span class="w"> </span>-y
+<a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>sudo<span class="w"> </span>apt<span class="w"> </span>install<span class="w"> </span>-y<span class="w"> </span>nginx<span class="w"> </span>ufw<span class="w"> </span>unattended-upgrades<span class="w"> </span>ca-certificates<span class="w"> </span>curl<span class="w"> </span>git<span class="w"> </span>rsync
+<a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>sudo<span class="w"> </span>timedatectl<span class="w"> </span>set-timezone<span class="w"> </span>Asia/Kolkata<span class="w">      </span><span class="c1"># your time zone</span>
+<a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a>timedatectl<span class="w">                                     </span><span class="c1"># must say: System clock synchronized: yes</span>
+<a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a>
+<a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a>sudo<span class="w"> </span>ufw<span class="w"> </span>allow<span class="w"> </span>from<span class="w"> </span>&lt;ADMIN_NETWORK&gt;<span class="w"> </span>to<span class="w"> </span>any<span class="w"> </span>port<span class="w"> </span><span class="m">22</span><span class="w"> </span>proto<span class="w"> </span>tcp
+<a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a>sudo<span class="w"> </span>ufw<span class="w"> </span>allow<span class="w"> </span><span class="m">80</span>,443/tcp
+<a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a>sudo<span class="w"> </span>ufw<span class="w"> </span><span class="nb">enable</span>
+</code></pre></div>
+<p>Open a second SSH session to check that you can still log in, and only then close the first. Then switch off SSH logins with a password:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a><span class="nb">echo</span><span class="w"> </span><span class="s1">'PasswordAuthentication no'</span><span class="w"> </span><span class="p">|</span><span class="w"> </span>sudo<span class="w"> </span>tee<span class="w"> </span>/etc/ssh/sshd_config.d/10-no-passwords.conf
+<a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>sudo<span class="w"> </span>systemctl<span class="w"> </span>restart<span class="w"> </span>ssh
+</code></pre></div>
+<h2 id="4-install-docker">4. Install Docker<a class="headerlink" href="#4-install-docker" title="Permanent link">&para;</a></h2>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>sudo<span class="w"> </span>install<span class="w"> </span>-m<span class="w"> </span><span class="m">0755</span><span class="w"> </span>-d<span class="w"> </span>/etc/apt/keyrings
+<a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a>sudo<span class="w"> </span>curl<span class="w"> </span>-fsSL<span class="w"> </span>https://download.docker.com/linux/ubuntu/gpg<span class="w"> </span>-o<span class="w"> </span>/etc/apt/keyrings/docker.asc
+<a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a>sudo<span class="w"> </span>chmod<span class="w"> </span>a+r<span class="w"> </span>/etc/apt/keyrings/docker.asc
+<a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a>sudo<span class="w"> </span>tee<span class="w"> </span>/etc/apt/sources.list.d/docker.sources<span class="w"> </span><span class="s">&lt;&lt;EOT</span>
+<a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a><span class="s">Types: deb</span>
+<a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a><span class="s">URIs: https://download.docker.com/linux/ubuntu</span>
+<a id="__codelineno-3-7" name="__codelineno-3-7" href="#__codelineno-3-7"></a><span class="s">Suites: $(. /etc/os-release &amp;&amp; echo "$VERSION_CODENAME")</span>
+<a id="__codelineno-3-8" name="__codelineno-3-8" href="#__codelineno-3-8"></a><span class="s">Components: stable</span>
+<a id="__codelineno-3-9" name="__codelineno-3-9" href="#__codelineno-3-9"></a><span class="s">Architectures: $(dpkg --print-architecture)</span>
+<a id="__codelineno-3-10" name="__codelineno-3-10" href="#__codelineno-3-10"></a><span class="s">Signed-By: /etc/apt/keyrings/docker.asc</span>
+<a id="__codelineno-3-11" name="__codelineno-3-11" href="#__codelineno-3-11"></a><span class="s">EOT</span>
+<a id="__codelineno-3-12" name="__codelineno-3-12" href="#__codelineno-3-12"></a>sudo<span class="w"> </span>apt<span class="w"> </span>update
+<a id="__codelineno-3-13" name="__codelineno-3-13" href="#__codelineno-3-13"></a>sudo<span class="w"> </span>apt<span class="w"> </span>install<span class="w"> </span>-y<span class="w"> </span>docker-ce<span class="w"> </span>docker-ce-cli<span class="w"> </span>containerd.io<span class="w"> </span>docker-buildx-plugin<span class="w"> </span>docker-compose-plugin
+<a id="__codelineno-3-14" name="__codelineno-3-14" href="#__codelineno-3-14"></a><span class="nb">echo</span><span class="w"> </span><span class="s1">'{"log-driver": "json-file", "log-opts": {"max-size": "20m", "max-file": "5"}}'</span><span class="w"> </span><span class="p">|</span><span class="w"> </span>sudo<span class="w"> </span>tee<span class="w"> </span>/etc/docker/daemon.json
+<a id="__codelineno-3-15" name="__codelineno-3-15" href="#__codelineno-3-15"></a>sudo<span class="w"> </span>systemctl<span class="w"> </span>restart<span class="w"> </span>docker
+<a id="__codelineno-3-16" name="__codelineno-3-16" href="#__codelineno-3-16"></a>sudo<span class="w"> </span>docker<span class="w"> </span>run<span class="w"> </span>--rm<span class="w"> </span>hello-world
+</code></pre></div>
+<p>The <code>daemon.json</code> line stops the logs from filling the disk.</p>
+<h2 id="5-configure-and-start">5. Configure and start<a class="headerlink" href="#5-configure-and-start" title="Permanent link">&para;</a></h2>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>sudo<span class="w"> </span>git<span class="w"> </span>clone<span class="w"> </span>--branch<span class="w"> </span>v1.0.0<span class="w"> </span>https://github.com/acadstack/acadstack.git<span class="w"> </span>/opt/acadstack-src
+<a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a>sudo<span class="w"> </span>mkdir<span class="w"> </span>-p<span class="w"> </span>/opt/acadstack
+<a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a><span class="nb">cd</span><span class="w"> </span>/opt/acadstack
+<a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a>sudo<span class="w"> </span>cp<span class="w"> </span>/opt/acadstack-src/docker-compose.yml<span class="w"> </span>/opt/acadstack-src/app_env_vars.env<span class="w"> </span>.
+<a id="__codelineno-4-5" name="__codelineno-4-5" href="#__codelineno-4-5"></a>sudo<span class="w"> </span>chmod<span class="w"> </span><span class="m">600</span><span class="w"> </span>app_env_vars.env
+<a id="__codelineno-4-6" name="__codelineno-4-6" href="#__codelineno-4-6"></a>openssl<span class="w"> </span>rand<span class="w"> </span>-hex<span class="w"> </span><span class="m">24</span><span class="w">     </span><span class="c1"># for POSTGRES_PASSWORD</span>
+<a id="__codelineno-4-7" name="__codelineno-4-7" href="#__codelineno-4-7"></a>openssl<span class="w"> </span>rand<span class="w"> </span>-hex<span class="w"> </span><span class="m">32</span><span class="w">     </span><span class="c1"># for SECRET_KEY</span>
+<a id="__codelineno-4-8" name="__codelineno-4-8" href="#__codelineno-4-8"></a>sudo<span class="w"> </span>nano<span class="w"> </span>app_env_vars.env
+</code></pre></div>
+<p>Set these in <code>app_env_vars.env</code>:</p>
+<table>
+<thead>
+<tr>
+<th>Variable</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>POSTGRES_PASSWORD</code></td>
+<td>The first random value. Set it <strong>before the first start</strong>: editing it later does not change the database's password</td>
+</tr>
+<tr>
+<td><code>SECRET_KEY</code></td>
+<td>The second random value. If it is blank, every restart logs everyone out</td>
+</tr>
+<tr>
+<td><code>TZ</code></td>
+<td>Your time zone. Enrolment windows open and close by it</td>
+</tr>
+<tr>
+<td><code>EMAIL_USER</code>, <code>EMAIL_HOST</code>, <code>EMAIL_PORT</code></td>
+<td>The email account from step 1</td>
+</tr>
+<tr>
+<td><code>EMAIL_PASSWORD</code></td>
+<td>Its password. Keep the single quotes around it: without them, a <code>$</code> or <code>#</code> cuts the password short. Write a <code>'</code> inside the password as <code>\'</code></td>
+</tr>
+<tr>
+<td><code>EMAIL_FROM</code></td>
+<td>The sender's address. Needed only if <code>EMAIL_USER</code> is not an email address, as with Amazon SES and SendGrid</td>
+</tr>
+<tr>
+<td><code>EMAIL_DRYRUN</code></td>
+<td>Leave it <code>true</code> for now, so that no email is sent. Step 7 changes it</td>
+</tr>
+<tr>
+<td>All others</td>
+<td>Leave them as they are</td>
+</tr>
+</tbody>
+</table>
+<p>Keep a copy of this file in your institution's password manager.</p>
+<p>Start AcadStack:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>sudo<span class="w"> </span>docker<span class="w"> </span>compose<span class="w"> </span>--env-file<span class="w"> </span>app_env_vars.env<span class="w"> </span>up<span class="w"> </span>-d
+<a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a>sudo<span class="w"> </span>docker<span class="w"> </span>compose<span class="w"> </span>--env-file<span class="w"> </span>app_env_vars.env<span class="w"> </span>ps
+<a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a>sudo<span class="w"> </span>docker<span class="w"> </span>compose<span class="w"> </span>--env-file<span class="w"> </span>app_env_vars.env<span class="w"> </span>logs<span class="w"> </span>backend<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span><span class="s2">"Created the superuser"</span>
+<a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a>curl<span class="w"> </span>-sS<span class="w"> </span>-o<span class="w"> </span>/dev/null<span class="w"> </span>-w<span class="w"> </span><span class="s1">'%{http_code}\n'</span><span class="w"> </span>http://127.0.0.1:5300/acadstack/index.html<span class="w">     </span><span class="c1"># 200</span>
+</code></pre></div>
+<ul>
+<li>The backend may restart a few times while the database prepares itself. If a command shows nothing yet, wait a minute and repeat it.</li>
+<li>The third command shows the password of <code>admin</code>. AcadStack prints it only once, on the first start, so <strong>store it now</strong>.</li>
+<li>If you do not use face recognition, write <code>up -d db backend</code> instead of <code>up -d</code> here and in later steps. The photo features then do not work.</li>
+</ul>
+<blockquote>
+<p><strong>Never run <code>demo_data.py</code> on this server.</strong> It deletes the whole database. Use another machine for demos and training.</p>
+</blockquote>
+<h2 id="6-https">6. HTTPS<a class="headerlink" href="#6-https" title="Permanent link">&para;</a></h2>
+<p>With Let's Encrypt, get the certificate like this:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a>sudo<span class="w"> </span>apt<span class="w"> </span>install<span class="w"> </span>-y<span class="w"> </span>certbot<span class="w"> </span>python3-certbot-nginx
+<a id="__codelineno-6-2" name="__codelineno-6-2" href="#__codelineno-6-2"></a>sudo<span class="w"> </span>certbot<span class="w"> </span>certonly<span class="w"> </span>--nginx<span class="w"> </span>-d<span class="w"> </span>acadstack.example.edu<span class="w"> </span>--deploy-hook<span class="w"> </span><span class="s2">"systemctl reload nginx"</span>
+</code></pre></div>
+<p>With a certificate from your institution, copy the full chain and the key to the server and use their paths below. Put the expiry date in a shared calendar.</p>
+<p>Create <code>/etc/nginx/sites-available/acadstack</code>:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a><span class="c1"># The university's own public (outgoing) addresses. Many users share each one.</span>
+<a id="__codelineno-7-2" name="__codelineno-7-2" href="#__codelineno-7-2"></a><span class="k">geo</span><span class="w"> </span><span class="nv">$campus</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-7-3" name="__codelineno-7-3" href="#__codelineno-7-3"></a><span class="w">    </span><span class="kn">default</span><span class="w">         </span><span class="mi">0</span><span class="p">;</span>
+<a id="__codelineno-7-4" name="__codelineno-7-4" href="#__codelineno-7-4"></a><span class="w">    </span><span class="kn">203.0.113.0/28</span><span class="w">  </span><span class="mi">1</span><span class="p">;</span><span class="w">                 </span><span class="c1"># replace with yours; one line per range</span>
+<a id="__codelineno-7-5" name="__codelineno-7-5" href="#__codelineno-7-5"></a><span class="p">}</span>
+<a id="__codelineno-7-6" name="__codelineno-7-6" href="#__codelineno-7-6"></a><span class="c1"># A limit ignores requests whose key is empty.</span>
+<a id="__codelineno-7-7" name="__codelineno-7-7" href="#__codelineno-7-7"></a><span class="k">map</span><span class="w"> </span><span class="nv">$campus</span><span class="w"> </span><span class="nv">$outside_ip</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="kn">0</span><span class="w"> </span><span class="nv">$binary_remote_addr</span><span class="p">;</span><span class="w"> </span><span class="kn">1</span><span class="w"> </span><span class="s">""</span><span class="p">;</span><span class="w"> </span><span class="p">}</span>
+<a id="__codelineno-7-8" name="__codelineno-7-8" href="#__codelineno-7-8"></a><span class="k">map</span><span class="w"> </span><span class="nv">$campus</span><span class="w"> </span><span class="nv">$campus_ip</span><span class="w">  </span><span class="p">{</span><span class="w"> </span><span class="kn">0</span><span class="w"> </span><span class="s">""</span><span class="p">;</span><span class="w"> </span><span class="kn">1</span><span class="w"> </span><span class="nv">$binary_remote_addr</span><span class="p">;</span><span class="w"> </span><span class="p">}</span>
+<a id="__codelineno-7-9" name="__codelineno-7-9" href="#__codelineno-7-9"></a><span class="k">limit_req_zone</span><span class="w"> </span><span class="nv">$outside_ip</span><span class="w"> </span><span class="s">zone=outside:10m</span><span class="w"> </span><span class="s">rate=10r/s</span><span class="p">;</span>
+<a id="__codelineno-7-10" name="__codelineno-7-10" href="#__codelineno-7-10"></a><span class="k">limit_req_zone</span><span class="w"> </span><span class="nv">$campus_ip</span><span class="w">  </span><span class="s">zone=campus:1m</span><span class="w">   </span><span class="s">rate=30r/s</span><span class="p">;</span>
+<a id="__codelineno-7-11" name="__codelineno-7-11" href="#__codelineno-7-11"></a><span class="k">limit_req_status</span><span class="w"> </span><span class="mi">429</span><span class="p">;</span>
+<a id="__codelineno-7-12" name="__codelineno-7-12" href="#__codelineno-7-12"></a>
+<a id="__codelineno-7-13" name="__codelineno-7-13" href="#__codelineno-7-13"></a><span class="k">server</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-7-14" name="__codelineno-7-14" href="#__codelineno-7-14"></a><span class="w">    </span><span class="kn">listen</span><span class="w"> </span><span class="mi">80</span><span class="p">;</span>
+<a id="__codelineno-7-15" name="__codelineno-7-15" href="#__codelineno-7-15"></a><span class="w">    </span><span class="kn">server_name</span><span class="w"> </span><span class="s">acadstack.example.edu</span><span class="p">;</span>
+<a id="__codelineno-7-16" name="__codelineno-7-16" href="#__codelineno-7-16"></a><span class="w">    </span><span class="kn">return</span><span class="w"> </span><span class="mi">301</span><span class="w"> </span><span class="s">https://</span><span class="nv">$host$request_uri</span><span class="p">;</span>
+<a id="__codelineno-7-17" name="__codelineno-7-17" href="#__codelineno-7-17"></a><span class="p">}</span>
+<a id="__codelineno-7-18" name="__codelineno-7-18" href="#__codelineno-7-18"></a>
+<a id="__codelineno-7-19" name="__codelineno-7-19" href="#__codelineno-7-19"></a><span class="k">server</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-7-20" name="__codelineno-7-20" href="#__codelineno-7-20"></a><span class="w">    </span><span class="kn">listen</span><span class="w"> </span><span class="mi">443</span><span class="w"> </span><span class="s">ssl</span><span class="w"> </span><span class="s">http2</span><span class="p">;</span>
+<a id="__codelineno-7-21" name="__codelineno-7-21" href="#__codelineno-7-21"></a><span class="w">    </span><span class="kn">server_name</span><span class="w"> </span><span class="s">acadstack.example.edu</span><span class="p">;</span>
+<a id="__codelineno-7-22" name="__codelineno-7-22" href="#__codelineno-7-22"></a><span class="w">    </span><span class="kn">ssl_certificate</span><span class="w">     </span><span class="s">/etc/letsencrypt/live/acadstack.example.edu/fullchain.pem</span><span class="p">;</span>
+<a id="__codelineno-7-23" name="__codelineno-7-23" href="#__codelineno-7-23"></a><span class="w">    </span><span class="kn">ssl_certificate_key</span><span class="w"> </span><span class="s">/etc/letsencrypt/live/acadstack.example.edu/privkey.pem</span><span class="p">;</span>
+<a id="__codelineno-7-24" name="__codelineno-7-24" href="#__codelineno-7-24"></a><span class="w">    </span><span class="kn">ssl_protocols</span><span class="w"> </span><span class="s">TLSv1.2</span><span class="w"> </span><span class="s">TLSv1.3</span><span class="p">;</span>
+<a id="__codelineno-7-25" name="__codelineno-7-25" href="#__codelineno-7-25"></a><span class="w">    </span><span class="kn">add_header</span><span class="w"> </span><span class="s">Strict-Transport-Security</span><span class="w"> </span><span class="s">"max-age=31536000"</span><span class="w"> </span><span class="s">always</span><span class="p">;</span>
+<a id="__codelineno-7-26" name="__codelineno-7-26" href="#__codelineno-7-26"></a>
+<a id="__codelineno-7-27" name="__codelineno-7-27" href="#__codelineno-7-27"></a><span class="w">    </span><span class="kn">client_max_body_size</span><span class="w"> </span><span class="mi">16m</span><span class="p">;</span><span class="w">          </span><span class="c1"># the application's own upload limit</span>
+<a id="__codelineno-7-28" name="__codelineno-7-28" href="#__codelineno-7-28"></a><span class="w">    </span><span class="kn">proxy_read_timeout</span><span class="w"> </span><span class="s">180s</span><span class="p">;</span><span class="w">           </span><span class="c1"># face matching and large PDFs are slow</span>
+<a id="__codelineno-7-29" name="__codelineno-7-29" href="#__codelineno-7-29"></a><span class="w">    </span><span class="kn">proxy_set_header</span><span class="w"> </span><span class="s">Host</span><span class="w"> </span><span class="nv">$host</span><span class="p">;</span>
+<a id="__codelineno-7-30" name="__codelineno-7-30" href="#__codelineno-7-30"></a><span class="w">    </span><span class="kn">proxy_set_header</span><span class="w"> </span><span class="s">X-Forwarded-For</span><span class="w"> </span><span class="nv">$proxy_add_x_forwarded_for</span><span class="p">;</span>
+<a id="__codelineno-7-31" name="__codelineno-7-31" href="#__codelineno-7-31"></a><span class="w">    </span><span class="kn">proxy_set_header</span><span class="w"> </span><span class="s">X-Forwarded-Proto</span><span class="w"> </span><span class="nv">$scheme</span><span class="p">;</span>
+<a id="__codelineno-7-32" name="__codelineno-7-32" href="#__codelineno-7-32"></a><span class="w">    </span><span class="kn">proxy_cookie_flags</span><span class="w"> </span><span class="p">~</span><span class="w"> </span><span class="sr">secure</span><span class="w"> </span><span class="s">httponly</span><span class="w"> </span><span class="s">samesite=lax</span><span class="p">;</span>
+<a id="__codelineno-7-33" name="__codelineno-7-33" href="#__codelineno-7-33"></a>
+<a id="__codelineno-7-34" name="__codelineno-7-34" href="#__codelineno-7-34"></a><span class="w">    </span><span class="kn">location</span><span class="w"> </span><span class="p">=</span><span class="w"> </span><span class="s">/</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="kn">return</span><span class="w"> </span><span class="mi">302</span><span class="w"> </span><span class="s">/acadstack/</span><span class="p">;</span><span class="w"> </span><span class="p">}</span>
+<a id="__codelineno-7-35" name="__codelineno-7-35" href="#__codelineno-7-35"></a><span class="w">    </span><span class="kn">location</span><span class="w"> </span><span class="p">~</span><span class="w"> </span><span class="sr">^/acadstack/(login|login_with_code|send_login_code|gen_prk|reset_password)$</span><span class="w"> </span><span class="p">{</span>
+<a id="__codelineno-7-36" name="__codelineno-7-36" href="#__codelineno-7-36"></a><span class="w">        </span><span class="kn">limit_req</span><span class="w"> </span><span class="s">zone=outside</span><span class="w"> </span><span class="s">burst=100</span><span class="w"> </span><span class="s">nodelay</span><span class="p">;</span>
+<a id="__codelineno-7-37" name="__codelineno-7-37" href="#__codelineno-7-37"></a><span class="w">        </span><span class="kn">limit_req</span><span class="w"> </span><span class="s">zone=campus</span><span class="w">  </span><span class="s">burst=300</span><span class="w"> </span><span class="s">nodelay</span><span class="p">;</span>
+<a id="__codelineno-7-38" name="__codelineno-7-38" href="#__codelineno-7-38"></a><span class="w">        </span><span class="kn">proxy_pass</span><span class="w"> </span><span class="s">http://127.0.0.1:5300</span><span class="p">;</span>
+<a id="__codelineno-7-39" name="__codelineno-7-39" href="#__codelineno-7-39"></a><span class="w">    </span><span class="p">}</span>
+<a id="__codelineno-7-40" name="__codelineno-7-40" href="#__codelineno-7-40"></a><span class="w">    </span><span class="kn">location</span><span class="w"> </span><span class="s">/</span><span class="w"> </span><span class="p">{</span><span class="w"> </span><span class="kn">proxy_pass</span><span class="w"> </span><span class="s">http://127.0.0.1:5300</span><span class="p">;</span><span class="w"> </span><span class="p">}</span>
+<a id="__codelineno-7-41" name="__codelineno-7-41" href="#__codelineno-7-41"></a><span class="p">}</span>
+</code></pre></div>
+<p>Switch it on:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a>sudo<span class="w"> </span>ln<span class="w"> </span>-s<span class="w"> </span>/etc/nginx/sites-available/acadstack<span class="w"> </span>/etc/nginx/sites-enabled/
+<a id="__codelineno-8-2" name="__codelineno-8-2" href="#__codelineno-8-2"></a>sudo<span class="w"> </span>rm<span class="w"> </span>-f<span class="w"> </span>/etc/nginx/sites-enabled/default
+<a id="__codelineno-8-3" name="__codelineno-8-3" href="#__codelineno-8-3"></a>sudo<span class="w"> </span>nginx<span class="w"> </span>-t<span class="w"> </span><span class="o">&amp;&amp;</span><span class="w"> </span>sudo<span class="w"> </span>systemctl<span class="w"> </span>reload<span class="w"> </span>nginx
+<a id="__codelineno-8-4" name="__codelineno-8-4" href="#__codelineno-8-4"></a>sudo<span class="w"> </span>certbot<span class="w"> </span>renew<span class="w"> </span>--dry-run<span class="w">                    </span><span class="c1"># Let's Encrypt only</span>
+</code></pre></div>
+<p><strong>Enter your university's outgoing addresses under <code>geo</code>.</strong> Include any private ranges from which campus users reach this server directly. Otherwise the whole campus shares the limit meant for one outside address, and students may be refused when enrolment opens.</p>
+<p>These limits only stop floods of sign-in requests from overloading the server. AcadStack itself limits the number of emails, whatever the address. A refused request has status 429 in <code>/var/log/nginx/access.log</code>. Mobile networks also put many users behind one address, so raise the outside rate if students on mobile data are refused.</p>
+<p><strong>Check from another computer</strong> that the site opens over HTTPS, and that ports 5300, 5432 and 5060 do not answer, for example with <code>nc -vz acadstack.example.edu 5432</code>.</p>
+<h2 id="7-first-login-and-email">7. First login and email<a class="headerlink" href="#7-first-login-and-email" title="Permanent link">&para;</a></h2>
+<ol>
+<li>Open <code>https://acadstack.example.edu/</code> and log in as <code>admin</code> with the password from step 5.</li>
+<li>Change the password (the key icon at the top right).</li>
+<li>In <strong>Users → Find User</strong>, open <code>admin</code> and enter a real email address.</li>
+<li>In <strong>University → Settings</strong>, set:<ul>
+<li><code>app_url</code> to <code>https://acadstack.example.edu/acadstack/</code></li>
+<li><code>help_email</code> to the address for help requests</li>
+<li><code>signin_email_hourly_limit</code> to about 5% of your number of users, and higher on days when many people sign in for the first time</li>
+<li><code>daily_summary_enabled</code> and <code>summary_hours</code>, as you decide. <a href="../university_setup/#4-settings">Settings</a> explains them.</li>
+</ul>
+</li>
+<li>
+<p>In <code>app_env_vars.env</code>, set <code>EMAIL_DRYRUN=false</code>. Then apply it:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a><span class="nb">cd</span><span class="w"> </span>/opt/acadstack
+<a id="__codelineno-9-2" name="__codelineno-9-2" href="#__codelineno-9-2"></a>sudo<span class="w"> </span>docker<span class="w"> </span>compose<span class="w"> </span>--env-file<span class="w"> </span>app_env_vars.env<span class="w"> </span>up<span class="w"> </span>-d
+</code></pre></div>
+</li>
+<li>
+<p>Log out. Enter <code>admin</code>, press <strong>Email me a sign-in code</strong>, and sign in with the code. If no email arrives, look for the reason in the log:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a>sudo<span class="w"> </span>docker<span class="w"> </span>compose<span class="w"> </span>--env-file<span class="w"> </span>app_env_vars.env<span class="w"> </span>logs<span class="w"> </span>--tail<span class="w"> </span><span class="m">100</span><span class="w"> </span>backend
+</code></pre></div>
+</li>
+</ol>
+<p>Never set <code>LOG_LEVEL=DEBUG</code> on this server. With <code>EMAIL_DRYRUN=true</code> it writes sign-in codes and password reset keys to the log.</p>
+<h2 id="8-backups">8. Backups<a class="headerlink" href="#8-backups" title="Permanent link">&para;</a></h2>
+<p>Back up three things: the database, the folder <code>/opt/acadstack/uploads</code>, and <code>app_env_vars.env</code> (step 5).</p>
+<p>Create <code>/usr/local/sbin/acadstack-backup</code>, owned by root, with mode 700. Root needs an SSH key for the backup machine.</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-11-1" name="__codelineno-11-1" href="#__codelineno-11-1"></a><span class="ch">#!/bin/bash</span>
+<a id="__codelineno-11-2" name="__codelineno-11-2" href="#__codelineno-11-2"></a><span class="nb">set</span><span class="w"> </span>-euo<span class="w"> </span>pipefail
+<a id="__codelineno-11-3" name="__codelineno-11-3" href="#__codelineno-11-3"></a><span class="nb">cd</span><span class="w"> </span>/opt/acadstack
+<a id="__codelineno-11-4" name="__codelineno-11-4" href="#__codelineno-11-4"></a><span class="nv">DEST</span><span class="o">=</span>/var/backups/acadstack
+<a id="__codelineno-11-5" name="__codelineno-11-5" href="#__codelineno-11-5"></a><span class="nv">REMOTE</span><span class="o">=</span>backup@backup.example.edu:/srv/acadstack
+<a id="__codelineno-11-6" name="__codelineno-11-6" href="#__codelineno-11-6"></a>mkdir<span class="w"> </span>-p<span class="w"> </span><span class="s2">"</span><span class="nv">$DEST</span><span class="s2">"</span><span class="p">;</span><span class="w"> </span>chmod<span class="w"> </span><span class="m">700</span><span class="w"> </span><span class="s2">"</span><span class="nv">$DEST</span><span class="s2">"</span>
+<a id="__codelineno-11-7" name="__codelineno-11-7" href="#__codelineno-11-7"></a><span class="nv">F</span><span class="o">=</span><span class="s2">"</span><span class="nv">$DEST</span><span class="s2">/db_</span><span class="k">$(</span>date<span class="w"> </span>+%F_%H%M<span class="k">)</span><span class="s2">.dump"</span>
+<a id="__codelineno-11-8" name="__codelineno-11-8" href="#__codelineno-11-8"></a><span class="c1"># Database first, so that every file it refers to is in the copy of the uploads.</span>
+<a id="__codelineno-11-9" name="__codelineno-11-9" href="#__codelineno-11-9"></a>docker<span class="w"> </span>compose<span class="w"> </span>--env-file<span class="w"> </span>app_env_vars.env<span class="w"> </span><span class="nb">exec</span><span class="w"> </span>-T<span class="w"> </span>db<span class="w"> </span><span class="se">\</span>
+<a id="__codelineno-11-10" name="__codelineno-11-10" href="#__codelineno-11-10"></a><span class="w">  </span>sh<span class="w"> </span>-c<span class="w"> </span><span class="s1">'pg_dump -U "$POSTGRES_USER" -Fc "$POSTGRES_DB"'</span><span class="w"> </span>&gt;<span class="w"> </span><span class="s2">"</span><span class="nv">$F</span><span class="s2">.part"</span>
+<a id="__codelineno-11-11" name="__codelineno-11-11" href="#__codelineno-11-11"></a>mv<span class="w"> </span><span class="s2">"</span><span class="nv">$F</span><span class="s2">.part"</span><span class="w"> </span><span class="s2">"</span><span class="nv">$F</span><span class="s2">"</span>
+<a id="__codelineno-11-12" name="__codelineno-11-12" href="#__codelineno-11-12"></a>rsync<span class="w"> </span>-a<span class="w"> </span>--exclude<span class="w"> </span><span class="s1">'*.part'</span><span class="w"> </span>--exclude<span class="w"> </span>last_success<span class="w"> </span><span class="s2">"</span><span class="nv">$DEST</span><span class="s2">/"</span><span class="w"> </span><span class="s2">"</span><span class="nv">$REMOTE</span><span class="s2">/db/"</span>
+<a id="__codelineno-11-13" name="__codelineno-11-13" href="#__codelineno-11-13"></a>rsync<span class="w"> </span>-a<span class="w"> </span>uploads/<span class="w"> </span><span class="s2">"</span><span class="nv">$REMOTE</span><span class="s2">/uploads/"</span>
+<a id="__codelineno-11-14" name="__codelineno-11-14" href="#__codelineno-11-14"></a><span class="c1"># Reached only if both copies worked. The monitoring checks its age (step 9).</span>
+<a id="__codelineno-11-15" name="__codelineno-11-15" href="#__codelineno-11-15"></a>date<span class="w"> </span>&gt;<span class="w"> </span><span class="s2">"</span><span class="nv">$DEST</span><span class="s2">/last_success"</span>
+<a id="__codelineno-11-16" name="__codelineno-11-16" href="#__codelineno-11-16"></a>rsync<span class="w"> </span>-a<span class="w"> </span><span class="s2">"</span><span class="nv">$DEST</span><span class="s2">/last_success"</span><span class="w"> </span><span class="s2">"</span><span class="nv">$REMOTE</span><span class="s2">/"</span>
+<a id="__codelineno-11-17" name="__codelineno-11-17" href="#__codelineno-11-17"></a>find<span class="w"> </span><span class="s2">"</span><span class="nv">$DEST</span><span class="s2">"</span><span class="w"> </span>-name<span class="w"> </span><span class="s1">'db_*'</span><span class="w"> </span>-mtime<span class="w"> </span>+14<span class="w"> </span>-delete
+</code></pre></div>
+<p>On the backup machine, create the folder <code>/srv/acadstack</code>. Run the script once by hand, and check that the dump, the uploads and the file <code>last_success</code> arrived. Then schedule it in <code>/etc/cron.d/acadstack</code>:</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-12-1" name="__codelineno-12-1" href="#__codelineno-12-1"></a>MAILTO=sysadmin@example.edu
+<a id="__codelineno-12-2" name="__codelineno-12-2" href="#__codelineno-12-2"></a>30 1 * * * root /usr/local/sbin/acadstack-backup
+</code></pre></div>
+<ul>
+<li><code>MAILTO</code> needs a working mail program on the server. Without one, only the alert on <code>last_success</code> in step 9 tells you that a backup failed.</li>
+<li>Run the backup more often during enrolment and grade submission. If the server fails, you lose everything since the last backup.</li>
+<li>Encrypt the backup storage, and decide how long it keeps old dumps. The script deletes only the server's own copies, after 14 days.</li>
+</ul>
+<h3 id="restore">Restore<a class="headerlink" href="#restore" title="Permanent link">&para;</a></h3>
+<p>Use the same AcadStack version that made the dump. To rehearse, prepare a spare machine with steps 3 to 5 and <strong>leave <code>EMAIL_DRYRUN=true</code> there</strong>. Otherwise the copy emails your real users.</p>
+<div class="highlight"><pre><span></span><code><a id="__codelineno-13-1" name="__codelineno-13-1" href="#__codelineno-13-1"></a><span class="nb">cd</span><span class="w"> </span>/opt/acadstack
+<a id="__codelineno-13-2" name="__codelineno-13-2" href="#__codelineno-13-2"></a><span class="nv">C</span><span class="o">=</span><span class="s2">"sudo docker compose --env-file app_env_vars.env"</span>
+<a id="__codelineno-13-3" name="__codelineno-13-3" href="#__codelineno-13-3"></a><span class="nv">$C</span><span class="w"> </span>stop<span class="w"> </span>backend
+<a id="__codelineno-13-4" name="__codelineno-13-4" href="#__codelineno-13-4"></a><span class="nv">$C</span><span class="w"> </span><span class="nb">exec</span><span class="w"> </span>-T<span class="w"> </span>db<span class="w"> </span>sh<span class="w"> </span>-c<span class="w"> </span><span class="s1">'dropdb --if-exists --force -U "$POSTGRES_USER" "$POSTGRES_DB" &amp;&amp; createdb -U "$POSTGRES_USER" "$POSTGRES_DB"'</span>
+<a id="__codelineno-13-5" name="__codelineno-13-5" href="#__codelineno-13-5"></a><span class="nv">$C</span><span class="w"> </span><span class="nb">exec</span><span class="w"> </span>-T<span class="w"> </span>db<span class="w"> </span>sh<span class="w"> </span>-c<span class="w"> </span><span class="s1">'pg_restore -U "$POSTGRES_USER" -d "$POSTGRES_DB" --no-owner --exit-on-error'</span><span class="w"> </span>&lt;<span class="w"> </span>db_&lt;DATE&gt;.dump
+<a id="__codelineno-13-6" name="__codelineno-13-6" href="#__codelineno-13-6"></a>sudo<span class="w"> </span>rsync<span class="w"> </span>-a<span class="w"> </span>&lt;BACKUP&gt;/uploads/<span class="w"> </span>uploads/
+<a id="__codelineno-13-7" name="__codelineno-13-7" href="#__codelineno-13-7"></a><span class="nv">$C</span><span class="w"> </span>up<span class="w"> </span>-d<span class="w"> </span>backend
+</code></pre></div>
+<p>This <strong>replaces the whole database</strong> of the machine you run it on. Afterwards, log in with a password from the original system, and open a student's photo or document.</p>
+<p><strong>Do not go live until one restore has worked.</strong></p>
+<h2 id="9-monitoring-and-load-test">9. Monitoring and load test<a class="headerlink" href="#9-monitoring-and-load-test" title="Permanent link">&para;</a></h2>
+<p>Set up alerts for these:</p>
+<ul>
+<li><code>https://acadstack.example.edu/acadstack/health</code> does not return status 200. It covers nginx, the backend and the database.</li>
+<li>Disk use is above 80%.</li>
+<li>The file <code>/srv/acadstack/last_success</code> <strong>on the backup machine</strong> is more than 26 hours old. Do not check the dumps on the server instead: they are new even when copying them fails.</li>
+<li>The certificate has less than 21 days left.</li>
+<li>The backend's log has one of these messages:</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>Message</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>Error when sending Email</code></td>
+<td>An email could not be sent. The user is not told</td>
+</tr>
+<tr>
+<td><code>the hourly limit is used up</code></td>
+<td>Some users asked for a sign-in code or reset key and got no email. Either <code>signin_email_hourly_limit</code> is too low, or somebody is requesting codes for other people</td>
+</tr>
+</tbody>
+</table>
+<p>The log is deleted when the container is replaced, which happens on every upgrade and every change to <code>app_env_vars.env</code>. To keep it, first run <code>sudo sh -c 'docker logs acadstack_backend &gt; /root/acadstack-$(date +%F_%H%M).log 2&gt;&amp;1'</code>. It can hold personal data, so keep it confidential.</p>
+<p><strong>Run a load test before the first enrolment</strong>, on a separate machine with made-up users and <code>EMAIL_DRYRUN=true</code>. Imitate the students you expect in the busiest ten minutes: they sign in, list the courses and enrol. If it is slow, move to faster cores, or open enrolment to one batch at a time. Also check that nginx refuses nobody (status 429).</p>
+<p>Separately, time a few real sign-in codes to staff mailboxes. Before the enrolment day, ask students to set a password, so that slow email does not keep them out.</p>
+<h2 id="10-set-up-the-university">10. Set up the university<a class="headerlink" href="#10-set-up-the-university" title="Permanent link">&para;</a></h2>
+<p>The academic office follows <a href="../university_setup/">Setting up your university</a>, in the order of its <a href="../university_setup/#11-a-suggested-order-and-a-final-check">section 11</a>. Three points matter for the installation:</p>
+<ul>
+<li><strong>Email addresses must be correct.</strong> Whoever reads the registered mailbox can sign in as that user.</li>
+<li><strong>First sign-ins need emails.</strong> Users added from a file get no email and have no known password. Tell them their login id, and to press <strong>Email me a sign-in code</strong> on the login page. Spread the first sign-ins over several days, or raise <code>signin_email_hourly_limit</code> for those days.</li>
+<li><strong>Your own certificates and grade sheets.</strong> To replace a layout, put a template with the same file name in <code>/opt/acadstack/uploads/report_templates/</code>. The originals are in <code>/opt/acadstack-src/api_service/report_templates/</code>.</li>
+</ul>
+<h2 id="11-go-live-check-and-routine-work">11. Go-live check and routine work<a class="headerlink" href="#11-go-live-check-and-routine-work" title="Permanent link">&para;</a></h2>
+<p>Check each line before you give users the address:</p>
+<ul>
+<li>HTTPS works, and ports 5300, 5432 and 5060 are closed from outside.</li>
+<li>The <code>admin</code> password is changed, and at least two named people have administrator accounts.</li>
+<li>A sign-in code reaches a student's address within a minute, and not in spam.</li>
+<li>The email account's daily limit covers the busiest day (step 1).</li>
+<li>If summaries are on, a test student and a test instructor each received one.</li>
+<li>After <code>sudo docker compose --env-file app_env_vars.env up -d --force-recreate</code>, users are still logged in and an uploaded photo still opens.</li>
+<li>Last night's backup is on the other machine, and a restore has worked.</li>
+<li>A test student can enrol in a test offering, a grade can be entered, and a grade sheet PDF opens.</li>
+<li>AcadStack comes back by itself after the server restarts.</li>
+<li>The load test is done, and alerts reach a person.</li>
+</ul>
+<table>
+<thead>
+<tr>
+<th>When</th>
+<th>Do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Weekly</td>
+<td>Check the backups, the disk space and the backend's log</td>
+</tr>
+<tr>
+<td>Monthly</td>
+<td>Install OS updates and restart the server outside working hours. For database fixes, run <code>sudo docker compose --env-file app_env_vars.env pull db</code> and then <code>up -d</code></td>
+</tr>
+<tr>
+<td>Each semester</td>
+<td>Rehearse a restore, and review who holds administrator roles</td>
+</tr>
+</tbody>
+</table>
+<h3 id="upgrade-acadstack">Upgrade AcadStack<a class="headerlink" href="#upgrade-acadstack" title="Permanent link">&para;</a></h3>
+<ol>
+<li>Read the release notes, and try the upgrade on a restored copy (step 8), with <code>EMAIL_DRYRUN=true</code>.</li>
+<li>Run the backup, and save the log (step 9).</li>
+<li>Change the two AcadStack image tags in <code>docker-compose.yml</code>.</li>
+<li>Run <code>sudo docker compose --env-file app_env_vars.env pull</code>, then the same command with <code>up -d</code>. AcadStack updates the database when it starts.</li>
+<li>Check <code>logs backend</code> for errors, then log in.</li>
+</ol>
+<p>Do not change the major version of Postgres (17) this way. That needs a dump from the old version and a restore into the new one.</p>
+<h3 id="go-back-to-the-old-version">Go back to the old version<a class="headerlink" href="#go-back-to-the-old-version" title="Permanent link">&para;</a></h3>
+<p>Database updates cannot be undone, so going back means restoring the backup made before the upgrade. <strong>Everything entered since that backup is lost.</strong></p>
+<ol>
+<li>Save the log (step 9). It shows what went wrong.</li>
+<li>Change the two image tags in <code>docker-compose.yml</code> back. Do this before the restore, or the new version updates the restored database again.</li>
+<li>Run the commands under <a href="#restore">Restore</a>, with the dump made before the upgrade.</li>
+<li>Run <code>up -d</code> as in step 5, so that the face service also goes back. Check <code>logs backend</code> for errors, then log in.</li>
+</ol>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.tabs", "navigation.sections", "navigation.top", "navigation.instant", "toc.follow", "search.suggest", "search.highlight", "content.code.copy", "content.action.view"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>
